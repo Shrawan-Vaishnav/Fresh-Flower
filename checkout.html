@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout - Fiama.</title>
+
+  <!-- Montserrat Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-white text-[#333333] antialiased overflow-x-hidden font-['Montserrat',sans-serif]">
+
+  <!-- Header (Injected via /src/js/main.js) -->
+  <header id="header"></header>
+
+  <!-- Main Content -->
+  <main id="app">
+
+    <!-- 1. BREADCRUMB BANNER -->
+    <section class="w-full bg-[#F5F5F5] py-10 sm:py-14">
+      <div class="max-w-[1300px] mx-auto px-4 sm:px-6 text-center">
+        <h1 class="text-[28px] sm:text-[34px] font-bold text-[#222222] tracking-tight">
+          Checkout
+        </h1>
+        <nav aria-label="Breadcrumb"
+          class="mt-1.5 flex items-center justify-center gap-2 text-[13px] sm:text-[14px] text-[#555555]">
+          <a href="/index.html" class="hover:text-[#E55472] transition-colors">Home</a>
+          <span>&gt;</span>
+          <span class="text-[#222222] font-medium">Checkout</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 2. CHECKOUT CONTENT -->
+    <section class="max-w-[1140px] mx-auto px-4 sm:px-6 pt-12 sm:pt-16 pb-16 text-left">
+
+      <!-- Top Notice & Collapsible Slide Panels -->
+      <div class="space-y-5">
+
+        <!-- Returning Customer Strip -->
+        <div class="bg-[#F8F9FA] px-5 py-4.5 text-[15px] sm:text-[16px] text-[#222222]">
+          <span class="font-medium">Returning customer?</span>
+          <button id="co-toggle-login" type="button" aria-expanded="false"
+            class="text-[#E55472] hover:underline font-normal ml-1 cursor-pointer">
+            Click here to login
+          </button>
+        </div>
+
+        <!-- Returning Customer Login Box (Slow Slide Down / Up) -->
+        <div id="co-login-panel"
+          style="max-height: 0px; opacity: 0; overflow: hidden; transition: max-height 580ms cubic-bezier(0.22, 1, 0.36, 1), opacity 420ms ease;">
+          <div class="bg-white border border-[#EFEFEF] p-6 sm:p-8 w-full">
+            <p class="text-[15px] sm:text-[16px] text-[#555555] mb-5">
+              Please login your accont.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div class="relative">
+                <input type="text" placeholder="Enter your name"
+                  class="w-full h-[50px] bg-[#F7F7F7] pl-4 pr-11 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#777777] outline-none focus:ring-1 focus:ring-[#E55472]">
+                <span class="absolute right-4 top-1/2 -translate-y-1/2 text-[#E55472] pointer-events-none">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z" />
+                  </svg>
+                </span>
+              </div>
+
+              <div class="relative">
+                <input type="email" placeholder="Enter email address"
+                  class="w-full h-[50px] bg-[#F7F7F7] pl-4 pr-11 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#777777] outline-none focus:ring-1 focus:ring-[#E55472]">
+                <span class="absolute right-4 top-1/2 -translate-y-1/2 text-[#E55472] pointer-events-none">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+
+            <div class="mt-5 flex flex-wrap items-center gap-4">
+              <button type="button"
+                class="h-[48px] px-8 bg-[#E55472] hover:bg-[#333333] text-white text-[14px] font-medium uppercase tracking-wider transition-colors cursor-pointer">
+                LOGIN
+              </button>
+
+              <label class="inline-flex items-center gap-2 text-[14.5px] sm:text-[15px] text-[#666666] cursor-pointer select-none">
+                <input type="checkbox" class="w-4 h-4 accent-[#E55472] cursor-pointer">
+                <span>Remember me</span>
+              </label>
+            </div>
+
+            <div class="mt-3.5">
+              <a href="/account.html" class="text-[14.5px] sm:text-[15px] text-[#555555] hover:text-[#E55472] transition-colors">
+                Lost your password?
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Have a Coupon Strip -->
+        <div class="bg-[#F8F9FA] px-5 py-4.5 text-[15px] sm:text-[16px] text-[#222222]">
+          <span class="font-medium">Have a coupon?</span>
+          <button id="co-toggle-coupon" type="button" aria-expanded="false"
+            class="text-[#E55472] hover:underline font-normal ml-1 cursor-pointer">
+            Click here to enter your code
+          </button>
+        </div>
+
+        <!-- Coupon Box (Slow Slide Down / Up) -->
+        <div id="co-coupon-panel"
+          style="max-height: 0px; opacity: 0; overflow: hidden; transition: max-height 580ms cubic-bezier(0.22, 1, 0.36, 1), opacity 420ms ease;">
+          <div class="bg-white border border-[#EFEFEF] p-6 sm:p-8 w-full">
+            <p class="text-[15px] sm:text-[16px] text-[#555555] leading-relaxed mb-5">
+              If you have a coupon code, please apply it below.
+            </p>
+
+            <div class="space-y-4">
+              <input id="co-coupon-code" type="text" placeholder="Coupon code"
+                class="w-full h-[50px] bg-[#F7F7F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#777777] outline-none focus:ring-1 focus:ring-[#E55472]">
+
+              <div>
+                <button id="co-apply-coupon-btn" type="button"
+                  class="h-[48px] px-7 bg-[#555555] hover:bg-[#E55472] text-white text-[14px] font-medium uppercase tracking-wider transition-colors cursor-pointer">
+                  APPLY COUPON
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Checkout Form -->
+      <form id="checkout-form" class="mt-10">
+        <h2 class="text-[20px] sm:text-[22px] font-semibold text-[#222222] mb-5">
+          Billing Details
+        </h2>
+
+        <!-- Billing Box -->
+        <div class="bg-white border border-[#EFEFEF] p-5 sm:p-8 space-y-6">
+          <h3 class="text-[16px] sm:text-[17px] font-medium text-[#222222]">
+            Personal Information
+          </h3>
+
+          <!-- Row 1: First name / Last name -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="relative">
+              <input id="co-first-name" type="text" placeholder="First name"
+                class="w-full h-[50px] bg-[#F7F7F7] pl-4 pr-10 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+              <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-[#E55472] pointer-events-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z" />
+                </svg>
+              </span>
+            </div>
+
+            <div class="relative">
+              <input id="co-last-name" type="text" placeholder="Last name"
+                class="w-full h-[50px] bg-[#F7F7F7] pl-4 pr-10 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+              <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-[#E55472] pointer-events-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z" />
+                </svg>
+              </span>
+            </div>
+          </div>
+
+          <!-- Row 2: email address / phone number -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="relative">
+              <input id="co-email" type="email" placeholder="email address"
+                class="w-full h-[50px] bg-[#F7F7F7] pl-4 pr-10 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+              <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-[#E55472] pointer-events-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+                </svg>
+              </span>
+            </div>
+
+            <div class="relative">
+              <input id="co-phone" type="tel" placeholder="phone number"
+                class="w-full h-[50px] bg-[#F7F7F7] pl-4 pr-10 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+              <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-[#E55472] pointer-events-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+                </svg>
+              </span>
+            </div>
+          </div>
+
+          <!-- Row 3: Company name / Company address -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="relative">
+              <input id="co-company" type="text" placeholder="Company name (optional)"
+                class="w-full h-[50px] bg-[#F7F7F7] pl-4 pr-10 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+              <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-[#E55472] pointer-events-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z" />
+                </svg>
+              </span>
+            </div>
+
+            <div class="relative">
+              <input id="co-company-address" type="text" placeholder="Company address (optional)"
+                class="w-full h-[50px] bg-[#F7F7F7] pl-4 pr-10 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+              <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-[#E55472] pointer-events-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z" />
+                </svg>
+              </span>
+            </div>
+          </div>
+
+          <!-- Country Custom Dropdown -->
+          <div>
+            <label class="block text-[15px] sm:text-[16px] font-medium text-[#222222] mb-2.5">
+              Country
+            </label>
+            <div id="co-country-dropdown" class="relative w-full md:w-[49%]">
+              <input id="co-country-value" type="hidden" value="">
+              <button id="co-country-trigger" type="button"
+                class="w-full h-[50px] bg-white border border-[#E5E5E5] px-4 flex items-center justify-between text-[14.5px] sm:text-[15px] font-semibold text-[#555555] cursor-pointer">
+                <span id="co-country-label">Select Country</span>
+                <span id="co-country-arrow" class="text-[#E55472] transition-transform duration-200">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 5v14" />
+                    <path d="m19 12-7 7-7-7" />
+                  </svg>
+                </span>
+              </button>
+
+              <ul id="co-country-menu"
+                class="hidden absolute left-0 right-0 top-[calc(100%+4px)] z-30 bg-white border border-[#E5E5E5] rounded-xs shadow-md overflow-hidden text-[14.5px] sm:text-[15px]">
+                <li data-country-opt=""
+                  class="px-4 py-3 bg-[#F6F6F6] font-semibold text-[#555555] cursor-pointer">
+                  Select Country
+                </li>
+                <li data-country-opt="Australia"
+                  class="px-4 py-3 text-[#555555] hover:bg-[#F8F8F8] cursor-pointer">
+                  Australia
+                </li>
+                <li data-country-opt="Canada"
+                  class="px-4 py-3 text-[#555555] hover:bg-[#F8F8F8] cursor-pointer">
+                  Canada
+                </li>
+                <li data-country-opt="China"
+                  class="px-4 py-3 text-[#555555] hover:bg-[#F8F8F8] cursor-pointer">
+                  China
+                </li>
+                <li data-country-opt="Morocco"
+                  class="px-4 py-3 text-[#555555] hover:bg-[#F8F8F8] cursor-pointer">
+                  Morocco
+                </li>
+                <li data-country-opt="Saudi Arabia"
+                  class="px-4 py-3 text-[#555555] hover:bg-[#F8F8F8] cursor-pointer">
+                  Saudi Arabia
+                </li>
+                <li data-country-opt="United Kingdom (UK)"
+                  class="px-4 py-3 text-[#555555] hover:bg-[#F8F8F8] cursor-pointer">
+                  United Kingdom (UK)
+                </li>
+                <li data-country-opt="United States (US)"
+                  class="px-4 py-3 text-[#555555] hover:bg-[#F8F8F8] cursor-pointer">
+                  United States (US)
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Address -->
+          <div>
+            <label class="block text-[15px] sm:text-[16px] font-medium text-[#222222] mb-2.5">
+              Address
+            </label>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <input id="co-address" type="text" placeholder="House number and street name"
+                class="w-full h-[50px] bg-[#F7F7F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+              <input id="co-apartment" type="text" placeholder="Apartment, suite, unit etc. (optional)"
+                class="w-full h-[50px] bg-[#F7F7F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+            </div>
+          </div>
+
+          <!-- Town / City / State / Zip -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div>
+              <label for="co-city" class="block text-[15px] sm:text-[16px] font-medium text-[#222222] mb-2.5">
+                Town / City
+              </label>
+              <input id="co-city" type="text" placeholder="City"
+                class="w-full h-[50px] bg-[#F7F7F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+            </div>
+
+            <div>
+              <label for="co-state" class="block text-[15px] sm:text-[16px] font-medium text-[#222222] mb-2.5">
+                State
+              </label>
+              <input id="co-state" type="text" placeholder="State"
+                class="w-full h-[50px] bg-[#F7F7F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+            </div>
+
+            <div>
+              <label for="co-zip" class="block text-[15px] sm:text-[16px] font-medium text-[#222222] mb-2.5">
+                Zip
+              </label>
+              <input id="co-zip" type="text" placeholder="Zip"
+                class="w-full h-[50px] bg-[#F7F7F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+            </div>
+          </div>
+
+          <!-- Create an account -->
+          <label class="inline-flex items-center gap-2.5 text-[14px] sm:text-[14.5px] text-[#666666] cursor-pointer select-none">
+            <input type="checkbox" class="w-4 h-4 accent-[#E55472] cursor-pointer">
+            <span>Create an account?</span>
+          </label>
+
+          <!-- Order Notes -->
+          <div>
+            <label for="co-notes" class="block text-[15px] sm:text-[16px] font-medium text-[#222222] mb-2.5">
+              Order Notes (optional)
+            </label>
+            <div class="relative">
+              <textarea id="co-notes" rows="4" placeholder="Notes about your order, e.g. special notes for delivery."
+                class="w-full bg-[#F7F7F7] p-4 pr-10 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472] resize-y"></textarea>
+              <span class="absolute right-3.5 top-4 text-[#E55472] pointer-events-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom 2-Column Split: Payment Method (Left) + Cart Totals (Right) -->
+        <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Left: Payment Method -->
+          <div class="lg:col-span-6 space-y-5">
+            <h2 class="text-[20px] sm:text-[22px] font-semibold text-[#222222]">
+              Payment Method
+            </h2>
+
+            <div id="co-payment-methods" class="border border-[#EAEAEA] divide-y divide-[#EAEAEA] bg-white text-[15.5px] sm:text-[16px]">
+
+              <!-- 1. Check payments -->
+              <div class="p-4 sm:p-5">
+                <label class="flex items-center gap-3 font-medium text-[#222222] cursor-pointer">
+                  <input type="radio" name="payment_method" value="check" class="w-4 h-4 accent-[#333333] cursor-pointer">
+                  <span>Check payments</span>
+                </label>
+                <div data-payment-slide="check"
+                  style="max-height: 0px; opacity: 0; overflow: hidden; transition: max-height 580ms cubic-bezier(0.22, 1, 0.36, 1), opacity 420ms ease;">
+                  <div class="relative mt-4 bg-white border border-[#EFEFEF] shadow-[0_3px_12px_rgba(0,0,0,0.06)] px-4.5 py-4 text-[14.5px] sm:text-[15px] text-[#555555]">
+                    <span
+                      class="absolute -top-1.5 left-5 w-3 h-3 bg-white border-l border-t border-[#EFEFEF] rotate-45"></span>
+                    Please send a check to Store Name, Store Street, Store Town, Store State / County, Store Postcode.
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2. Cash on delivery (Default Checked & Open) -->
+              <div class="p-4 sm:p-5">
+                <label class="flex items-center gap-3 font-medium text-[#222222] cursor-pointer">
+                  <input type="radio" name="payment_method" value="cod" checked class="w-4 h-4 accent-[#333333] cursor-pointer">
+                  <span>Cash on delivery</span>
+                </label>
+                <div data-payment-slide="cod"
+                  style="max-height: 240px; opacity: 1; overflow: hidden; transition: max-height 580ms cubic-bezier(0.22, 1, 0.36, 1), opacity 420ms ease;">
+                  <div class="relative mt-4 bg-white border border-[#EFEFEF] shadow-[0_3px_12px_rgba(0,0,0,0.06)] px-4.5 py-4 text-[14.5px] sm:text-[15px] text-[#555555]">
+                    <span
+                      class="absolute -top-1.5 left-5 w-3 h-3 bg-white border-l border-t border-[#EFEFEF] rotate-45"></span>
+                    Pay with cash upon delivery.
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. PayPal -->
+              <div class="p-4 sm:p-5">
+                <label class="flex flex-wrap items-center gap-3 font-medium text-[#222222] cursor-pointer">
+                  <input type="radio" name="payment_method" value="paypal" class="w-4 h-4 accent-[#333333] cursor-pointer">
+                  <span>PayPal</span>
+                  <span class="inline-flex items-center gap-1.5 border border-gray-200 px-2 py-1 text-[11px] font-bold uppercase select-none bg-white">
+                    <span class="text-[#003087]">PayPal</span>
+                    <span class="px-1.5 py-0.5 bg-[#1A1F71] text-white">VISA</span>
+                    <span class="px-1.5 py-0.5 bg-[#EB001B] text-white">MasterCard</span>
+                    <span class="px-1.5 py-0.5 bg-[#0066A1] text-white">Maestro</span>
+                    <span class="px-1.5 py-0.5 bg-[#006FCF] text-white">AMEX</span>
+                  </span>
+                </label>
+                <div data-payment-slide="paypal"
+                  style="max-height: 0px; opacity: 0; overflow: hidden; transition: max-height 580ms cubic-bezier(0.22, 1, 0.36, 1), opacity 420ms ease;">
+                  <div class="relative mt-4 bg-white border border-[#EFEFEF] shadow-[0_3px_12px_rgba(0,0,0,0.06)] px-4.5 py-4 text-[14.5px] sm:text-[15px] text-[#555555]">
+                    <span
+                      class="absolute -top-1.5 left-5 w-3 h-3 bg-white border-l border-t border-[#EFEFEF] rotate-45"></span>
+                    Pay via PayPal; you can pay with your credit card if you don&rsquo;t have a PayPal account.
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <p class="text-[14px] sm:text-[14.5px] text-[#777777] leading-[1.8]">
+              Your personal data will be used to process your order, support your experience throughout this website, and
+              for other purposes described in our privacy policy.
+            </p>
+
+            <div>
+              <button id="co-place-order-btn" type="button"
+                class="bg-[#E55472] hover:bg-[#333333] text-white text-[13.5px] font-semibold uppercase tracking-wider px-8 py-4 transition-colors cursor-pointer">
+                PLACE ORDER
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Cart Totals -->
+          <div class="lg:col-span-6">
+            <h2 class="text-[20px] sm:text-[22px] font-semibold text-[#222222] mb-5">
+              Cart Totals
+            </h2>
+
+            <div class="border-t border-b border-[#EAEAEA] divide-y divide-[#EAEAEA] text-[15px] sm:text-[15.5px]">
+              <div class="py-4 flex items-center justify-between">
+                <span class="font-medium text-[#333333]">Red Rose Bouquet &times; 2</span>
+                <span class="text-[#555555]">$298.00</span>
+              </div>
+
+              <div class="py-4 flex items-center justify-between">
+                <span class="font-medium text-[#333333]">Peach Rose Stems &times; 2</span>
+                <span class="text-[#555555]">$170.00</span>
+              </div>
+
+              <div class="py-4 flex items-center justify-between">
+                <span class="font-medium text-[#333333]">Purple Tulips Bouquet &times; 2</span>
+                <span class="text-[#555555]">$150.00</span>
+              </div>
+
+              <div class="py-4 flex items-center justify-between">
+                <span class="font-medium text-[#333333]">Shipping and Handing</span>
+                <span class="text-[#555555]">$15.00</span>
+              </div>
+
+              <div class="py-4 flex items-center justify-between">
+                <span class="font-medium text-[#333333]">Vat</span>
+                <span class="text-[#555555]">$00.00</span>
+              </div>
+
+              <div class="py-4.5 flex items-center justify-between text-[16px] sm:text-[17px]">
+                <span class="font-bold text-[#222222]">Order Total</span>
+                <span class="font-bold text-[#222222]">$633.00</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </form>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer"></footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+
+</body>
+
+</html>

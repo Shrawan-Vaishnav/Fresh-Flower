@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products - Fiama.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-white text-[#333333] antialiased overflow-x-hidden font-['Montserrat',sans-serif]">
+
+    <!-- Header -->
+    <header id="header"></header>
+
+    <!-- Main Content -->
+    <main id="app">
+
+        <!-- 1. BREADCRUMB BANNER -->
+        <section class="w-full bg-[#F5F5F5] py-9 sm:py-16">
+            <div class="max-w-[1300px] mx-auto px-4 sm:px-6 text-center">
+                <h1 class="text-[24px] sm:text-[34px] font-bold text-[#222222] tracking-tight">
+                    Products
+                </h1>
+                <nav aria-label="Breadcrumb"
+                    class="mt-1.5 sm:mt-2 flex items-center justify-center gap-2 text-[12px] sm:text-[12.5px] text-[#555555]">
+                    <a href="/index.html" class="hover:text-[#E55472] transition-colors">Home</a>
+                    <span>&gt;</span>
+                    <span class="text-[#222222] font-medium">Products</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- 2. PRODUCT SHOWCASE -->
+        <section class="max-w-[1300px] mx-auto px-4 sm:px-6 pt-8 sm:pt-16">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-12 items-start">
+
+                <!-- LEFT: VERTICAL THUMBNAIL STRIP + MAIN IMAGE (Side-by-side on Mobile & Desktop) -->
+                <div class="lg:col-span-6 flex flex-row gap-3 sm:gap-4 items-start">
+
+                    <!-- Left Thumbnail Strip (Loop + Clicked Item Moves to Top) -->
+                    <div class="w-[74px] sm:w-[92px] shrink-0">
+                        <div id="pd-thumb-viewport" class="overflow-hidden h-[306px] sm:h-[436px]">
+                            <div id="pd-thumb-track"
+                                class="flex flex-col gap-2.5 sm:gap-3 transition-transform duration-300 ease-out">
+
+                                <button type="button"
+                                    data-pd-thumb="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/2.png"
+                                    class="pd-thumb-btn shrink-0 bg-[#F9F9F9] h-[74px] sm:h-[100px] w-full overflow-hidden border border-[#E55472] transition-colors cursor-pointer">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/2.png"
+                                        alt="Thumb 1" class="w-full h-full object-cover">
+                                </button>
+
+                                <button type="button"
+                                    data-pd-thumb="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/3.png"
+                                    class="pd-thumb-btn shrink-0 bg-[#F9F9F9] h-[74px] sm:h-[100px] w-full overflow-hidden border border-transparent hover:border-[#E55472] transition-colors cursor-pointer">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/3.png"
+                                        alt="Thumb 2" class="w-full h-full object-cover">
+                                </button>
+
+                                <button type="button"
+                                    data-pd-thumb="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/4.png"
+                                    class="pd-thumb-btn shrink-0 bg-[#F9F9F9] h-[74px] sm:h-[100px] w-full overflow-hidden border border-transparent hover:border-[#E55472] transition-colors cursor-pointer">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/4.png"
+                                        alt="Thumb 3" class="w-full h-full object-cover">
+                                </button>
+
+                                <button type="button"
+                                    data-pd-thumb="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/1.png"
+                                    class="pd-thumb-btn shrink-0 bg-[#F9F9F9] h-[74px] sm:h-[100px] w-full overflow-hidden border border-transparent hover:border-[#E55472] transition-colors cursor-pointer">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/1.png"
+                                        alt="Thumb 4" class="w-full h-full object-cover">
+                                </button>
+
+                                <button type="button"
+                                    data-pd-thumb="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/5.png"
+                                    class="pd-thumb-btn shrink-0 bg-[#F9F9F9] h-[74px] sm:h-[100px] w-full overflow-hidden border border-transparent hover:border-[#E55472] transition-colors cursor-pointer">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/5.png"
+                                        alt="Thumb 5" class="w-full h-full object-cover">
+                                </button>
+
+                                <button type="button"
+                                    data-pd-thumb="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/6.png"
+                                    class="pd-thumb-btn shrink-0 bg-[#F9F9F9] h-[74px] sm:h-[100px] w-full overflow-hidden border border-transparent hover:border-[#E55472] transition-colors cursor-pointer">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/6.png"
+                                        alt="Thumb 6" class="w-full h-full object-cover">
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Large Main Image -->
+                    <div
+                        class="flex-1 w-full bg-[#F9F9F9] h-[306px] sm:h-auto sm:aspect-[4/4.7] overflow-hidden flex items-center justify-center">
+                        <img id="pd-main-img" src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/2.png"
+                            alt="Pink Flower Tree Red" class="w-full h-full object-cover">
+                    </div>
+
+                </div>
+
+                <!-- RIGHT: PRODUCT INFO -->
+                <div class="lg:col-span-6 text-left">
+                    <h2 id="pd-title"
+                        class="text-[22px] sm:text-[32px] font-medium text-[#222222] leading-[1.25] tracking-[-0.01em]">
+                        Pink Flower Tree Red
+                    </h2>
+
+                    <div class="mt-3 sm:mt-3.5 flex flex-wrap items-center gap-2.5 sm:gap-3.5">
+                        <span class="text-[19px] sm:text-[24px] font-semibold text-[#E55472] leading-none">
+                            $49.00
+                        </span>
+                        <span class="text-[14px] sm:text-[17px] text-[#C4C4C4] line-through leading-none">
+                            $65.00
+                        </span>
+                        <span
+                            class="text-[11.5px] sm:text-[12.5px] text-[#F5A623] flex items-center gap-1 leading-none">
+                            <span
+                                class="tracking-[0.04em] text-[12px] sm:text-[13px]">&#9734;&#9734;&#9734;&#9734;&#9734;</span>
+                            <span class="text-[#777777] text-[11px] sm:text-[12px] font-normal">( 95 Reviews )</span>
+                        </span>
+                    </div>
+
+                    <p class="mt-4 sm:mt-5 text-[13px] sm:text-[14px] text-[#666666] leading-[1.75]">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dignissimos repellendus repudiandae
+                        incidunt quidem
+                        pariatur expedita, quo quis modi tempore non.
+                    </p>
+
+                    <!-- Color -->
+                    <div class="mt-5 sm:mt-6">
+                        <p class="text-[13.5px] sm:text-[14px] font-medium text-[#222222] mb-2.5 sm:mb-3">Color</p>
+                        <div class="flex flex-wrap items-center gap-2.5 sm:gap-3">
+                            <button type="button" data-pd-color aria-label="Color 1"
+                                class="w-[22px] h-[22px] sm:w-[24px] sm:h-[24px] rounded-full bg-[#E55472] cursor-pointer transition-transform hover:scale-105"></button>
+                            <button type="button" data-pd-color aria-label="Color 2"
+                                class="w-[22px] h-[22px] sm:w-[24px] sm:h-[24px] rounded-full bg-[#8DC645] cursor-pointer transition-transform hover:scale-105"></button>
+                            <button type="button" data-pd-color aria-label="Color 3"
+                                class="w-[22px] h-[22px] sm:w-[24px] sm:h-[24px] rounded-full bg-[#6C63FF] cursor-pointer transition-transform hover:scale-105"></button>
+                            <button type="button" data-pd-color aria-label="Color 4"
+                                class="w-[22px] h-[22px] sm:w-[24px] sm:h-[24px] rounded-full bg-white border border-[#E5E5E5] cursor-pointer transition-transform hover:scale-105"></button>
+                            <button type="button" data-pd-color aria-label="Color 5"
+                                class="w-[22px] h-[22px] sm:w-[24px] sm:h-[24px] rounded-full bg-[#FF0000] cursor-pointer transition-transform hover:scale-105"></button>
+                            <button type="button" data-pd-color aria-label="Color 6"
+                                class="w-[22px] h-[22px] sm:w-[24px] sm:h-[24px] rounded-full bg-[#FFFF00] cursor-pointer transition-transform hover:scale-105"></button>
+                        </div>
+                    </div>
+
+                    <!-- Size -->
+                    <div class="mt-5 sm:mt-6">
+                        <p class="text-[13.5px] sm:text-[14px] font-medium text-[#222222] mb-2 sm:mb-2.5">Size</p>
+                        <div
+                            class="flex flex-wrap items-center gap-4 sm:gap-6 text-[13px] sm:text-[13.5px] text-[#555555]">
+                            <button type="button" data-pd-size
+                                class="hover:text-[#E55472] transition-colors cursor-pointer">S</button>
+                            <button type="button" data-pd-size
+                                class="hover:text-[#E55472] transition-colors cursor-pointer">M</button>
+                            <button type="button" data-pd-size
+                                class="hover:text-[#E55472] transition-colors cursor-pointer">L</button>
+                            <button type="button" data-pd-size
+                                class="hover:text-[#E55472] transition-colors cursor-pointer">XL</button>
+                            <button type="button" data-pd-size
+                                class="hover:text-[#E55472] transition-colors cursor-pointer">XXL</button>
+                        </div>
+                    </div>
+
+                    <!-- Qty + Add to Cart + Wishlist -->
+                    <div class="mt-6 sm:mt-7 flex flex-wrap items-center gap-2.5 sm:gap-3.5">
+                        <div
+                            class="flex items-center justify-between bg-[#F7F7F7] h-[44px] sm:h-[48px] w-[104px] sm:w-[124px] px-2.5 sm:px-3.5">
+                            <button id="pd-qty-minus" type="button" aria-label="Decrease quantity"
+                                class="text-[14px] text-[#555555] hover:text-[#E55472] transition-colors cursor-pointer px-1">
+                                -
+                            </button>
+                            <span id="pd-qty-val"
+                                class="text-[13.5px] sm:text-[14px] font-normal text-[#333333] select-none">
+                                02
+                            </span>
+                            <button id="pd-qty-plus" type="button" aria-label="Increase quantity"
+                                class="text-[14px] text-[#555555] hover:text-[#E55472] transition-colors cursor-pointer px-1">
+                                +
+                            </button>
+                        </div>
+
+                        <button id="pd-add-to-cart" type="button"
+                            class="h-[44px] sm:h-[48px] px-5 sm:px-7 bg-[#E55472] hover:bg-[#333333] text-white text-[11.5px] sm:text-[12.5px] font-semibold uppercase tracking-[0.06em] transition-colors cursor-pointer">
+                            ADD TO CART
+                        </button>
+
+                        <button id="pd-wishlist-btn" type="button" aria-label="Add to wishlist"
+                            class="w-[44px] h-[44px] sm:w-[48px] sm:h-[48px] bg-[#F7F7F7] hover:text-[#E55472] text-[#444444] flex items-center justify-center transition-colors cursor-pointer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Share -->
+                    <div
+                        class="mt-5 sm:mt-6 pt-4 sm:pt-5 border-t border-[#EFEFEF] flex items-center gap-4 sm:gap-5 text-[#666666]">
+                        <span
+                            class="text-[13.5px] sm:text-[14px] font-medium text-[#222222] mr-0.5 sm:mr-1">Share:</span>
+                        <a href="#" aria-label="Facebook" class="hover:text-[#E55472] transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="hover:text-[#E55472] transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Pinterest" class="hover:text-[#E55472] transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M8 20l4-9" />
+                                <path
+                                    d="M10.7 14c.437 1.263 1.43 2 2.55 2c2.071 0 3.75-1.554 3.75-4a5 5 0 1 0-9.7 1.7" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="hover:text-[#E55472] transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- SKU, Categories, Tags -->
+                    <div
+                        class="mt-5 sm:mt-6 pt-4 sm:pt-5 border-t border-[#EFEFEF] space-y-2 sm:space-y-2.5 text-[13px] sm:text-[14px]">
+                        <div class="flex items-center">
+                            <span class="w-24 sm:w-28 text-[#555555]">SKU:</span>
+                            <span class="text-[#333333]">12345</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-24 sm:w-28 text-[#555555]">Categories:</span>
+                            <span class="text-[#333333]">Flower</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-24 sm:w-28 text-[#555555]">Tags:</span>
+                            <span class="text-[#333333]">Love, Flower, Heart</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. DESCRIPTION / REVIEWS / SHIPPING TABS -->
+        <section class="max-w-[1300px] mx-auto px-4 sm:px-6 pt-10 sm:pt-16">
+            <div class="border-t border-[#EFEFEF] flex flex-wrap items-center justify-center gap-1 sm:gap-1.5">
+                <button type="button" data-pd-tab="description"
+                    class="pd-tab-btn px-4 sm:px-7 py-2.5 sm:py-3 bg-[#E55472] text-white text-[12.5px] sm:text-[13.5px] font-medium transition-colors cursor-pointer">
+                    Description
+                </button>
+                <button type="button" data-pd-tab="reviews"
+                    class="pd-tab-btn px-4 sm:px-7 py-2.5 sm:py-3 bg-[#3F3F3F] hover:bg-[#E55472] text-white text-[12.5px] sm:text-[13.5px] font-medium transition-colors cursor-pointer">
+                    Reviews
+                </button>
+                <button type="button" data-pd-tab="shipping"
+                    class="pd-tab-btn px-4 sm:px-7 py-2.5 sm:py-3 bg-[#3F3F3F] hover:bg-[#E55472] text-white text-[12.5px] sm:text-[13.5px] font-medium transition-colors cursor-pointer">
+                    Shipping
+                </button>
+            </div>
+
+            <div class="pt-7 sm:pt-9 pb-4">
+
+                <!-- 1. DESCRIPTION PANEL -->
+                <div id="pd-panel-description" class="pd-tab-panel max-w-[1120px] mx-auto text-center">
+                    <p class="text-[13px] sm:text-[14px] text-[#555555] leading-[1.85] sm:leading-[1.95]">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim veniam, quis nost exercit ullamco laboris nisi
+                        ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit
+                        esse cillum dolore eu fugiat nulla pariatur Excepte sint occaecat cupidatat non proident, sunt
+                        in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste
+                        natus error sit volu accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab
+                        illo inventore veritatis et quasi architecto beatae vitae dicta sunt explica Nemllo enim ipsam
+                        voluptatem quia voluptas sit aspernatur aut odit aut fugit,
+                    </p>
+                </div>
+
+                <!-- 2. REVIEWS PANEL -->
+                <div id="pd-panel-reviews" class="pd-tab-panel hidden">
+                    <div class="text-center mb-8 sm:mb-10">
+                        <h3
+                            class="inline-block text-[18px] sm:text-[22px] font-medium text-[#222222] pb-2.5 sm:pb-3 border-b border-[#EFEFEF] px-5 sm:px-6">
+                            Customer Reviews
+                        </h3>
+                        <div class="mt-3 sm:mt-4 flex items-center justify-center gap-2 text-[12.5px] sm:text-[13px]">
+                            <span class="text-[#777777] tracking-wider">&#9733;&#9733;&#9733;&#9734;&#9734;</span>
+                            <span class="text-[#777777]">( 95 Reviews )</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-start">
+                        <div class="lg:col-span-7 space-y-5 sm:space-y-6">
+                            <div class="flex items-start gap-3.5 sm:gap-5">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80"
+                                    alt="Adam Smit"
+                                    class="w-12 h-12 sm:w-[70px] sm:h-[70px] rounded-full object-cover shrink-0">
+                                <div class="flex-1 bg-[#F4F5F7] p-4 sm:p-6">
+                                    <div class="flex flex-wrap items-center justify-between gap-2">
+                                        <h4 class="text-[14px] sm:text-[15px] font-medium text-[#222222]">Adam Smit</h4>
+                                        <span
+                                            class="bg-[#E55472] text-white text-[11px] sm:text-[11.5px] font-medium px-3 py-1 rounded-full">
+                                            September 3, 2027
+                                        </span>
+                                    </div>
+                                    <div class="mt-1.5 text-[11.5px] sm:text-[12px] text-[#777777] tracking-wider">
+                                        &#9733;&#9733;&#9733;&#9734;&#9734;
+                                    </div>
+                                    <p class="mt-2.5 sm:mt-3 text-[13px] sm:text-[13.5px] text-[#555555] leading-[1.7]">
+                                        Arrived neatly wrapped with fresh petals and clean stems. Looked natural on the
+                                        table and lasted
+                                        well across the week.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 sm:gap-5">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80"
+                                    alt="Adam Smit"
+                                    class="w-12 h-12 sm:w-[70px] sm:h-[70px] rounded-full object-cover shrink-0">
+                                <div class="flex-1 bg-[#F4F5F7] p-4 sm:p-6">
+                                    <div class="flex flex-wrap items-center justify-between gap-2">
+                                        <h4 class="text-[14px] sm:text-[15px] font-medium text-[#222222]">Adam Smit</h4>
+                                        <span
+                                            class="bg-[#E55472] text-white text-[11px] sm:text-[11.5px] font-medium px-3 py-1 rounded-full">
+                                            September 2, 2027
+                                        </span>
+                                    </div>
+                                    <div class="mt-1.5 text-[11.5px] sm:text-[12px] text-[#777777] tracking-wider">
+                                        &#9733;&#9733;&#9733;&#9734;&#9734;
+                                    </div>
+                                    <p class="mt-2.5 sm:mt-3 text-[13px] sm:text-[13.5px] text-[#555555] leading-[1.7]">
+                                        Clean packaging and thoughtful presentation for gifting. Color tone matched the
+                                        product preview
+                                        closely.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 sm:gap-5">
+                                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=120&q=80"
+                                    alt="Adam Smit"
+                                    class="w-12 h-12 sm:w-[70px] sm:h-[70px] rounded-full object-cover shrink-0">
+                                <div class="flex-1 bg-[#F4F5F7] p-4 sm:p-6">
+                                    <div class="flex flex-wrap items-center justify-between gap-2">
+                                        <h4 class="text-[14px] sm:text-[15px] font-medium text-[#222222]">Adam Smit</h4>
+                                        <span
+                                            class="bg-[#E55472] text-white text-[11px] sm:text-[11.5px] font-medium px-3 py-1 rounded-full">
+                                            September 2, 2027
+                                        </span>
+                                    </div>
+                                    <div class="mt-1.5 text-[11.5px] sm:text-[12px] text-[#777777] tracking-wider">
+                                        &#9733;&#9733;&#9733;&#9734;&#9734;
+                                    </div>
+                                    <p class="mt-2.5 sm:mt-3 text-[13px] sm:text-[13.5px] text-[#555555] leading-[1.7]">
+                                        Smooth ordering experience and dependable delivery. Great option for home decor
+                                        or a gift.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-5 text-left">
+                            <h3
+                                class="text-[17px] sm:text-[18px] font-medium text-[#222222] pb-2.5 sm:pb-3 border-b border-[#EFEFEF] mb-4 sm:mb-5">
+                                Add a Review
+                            </h3>
+
+                            <form id="pd-review-form" class="space-y-3.5 sm:space-y-4">
+                                <div class="flex items-center gap-2 text-[13px] sm:text-[13.5px]">
+                                    <span class="text-[#333333] font-medium">Your Ratings:</span>
+                                    <span class="text-[#777777] tracking-wider cursor-pointer select-none">
+                                        &#9733;&#9733;&#9734;&#9734;&#9734;
+                                    </span>
+                                </div>
+
+                                <div class="relative bg-[#F4F5F7]">
+                                    <textarea rows="4" placeholder="Type your comments...."
+                                        class="w-full bg-transparent text-[13px] text-[#444444] placeholder:text-[#777777] p-3.5 sm:p-4 pr-10 outline-none resize-y"></textarea>
+                                    <span
+                                        class="absolute top-3.5 sm:top-4 right-3.5 text-[#E55472] pointer-events-none">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M12 20h9" />
+                                            <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                                        </svg>
+                                    </span>
+                                </div>
+
+                                <div class="relative bg-[#F4F5F7] h-[44px] sm:h-[46px] flex items-center">
+                                    <input type="text" placeholder="Type your name...."
+                                        class="w-full h-full bg-transparent text-[13px] text-[#444444] placeholder:text-[#777777] px-3.5 sm:px-4 pr-10 outline-none">
+                                    <span class="absolute right-3.5 text-[#E55472] pointer-events-none">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z" />
+                                        </svg>
+                                    </span>
+                                </div>
+
+                                <div class="relative bg-[#F4F5F7] h-[44px] sm:h-[46px] flex items-center">
+                                    <input type="email" placeholder="Type your email...."
+                                        class="w-full h-full bg-transparent text-[13px] text-[#444444] placeholder:text-[#777777] px-3.5 sm:px-4 pr-10 outline-none">
+                                    <span class="absolute right-3.5 text-[#E55472] pointer-events-none">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+                                        </svg>
+                                    </span>
+                                </div>
+
+                                <div class="relative bg-[#F4F5F7] h-[44px] sm:h-[46px] flex items-center">
+                                    <input type="url" placeholder="Type your website...."
+                                        class="w-full h-full bg-transparent text-[13px] text-[#444444] placeholder:text-[#777777] px-3.5 sm:px-4 pr-10 outline-none">
+                                    <span class="absolute right-3.5 text-[#E55472] pointer-events-none">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <path d="M2 12h20" />
+                                            <path
+                                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                                        </svg>
+                                    </span>
+                                </div>
+
+                                <label
+                                    class="flex items-start gap-2.5 pt-1 text-[12.5px] sm:text-[13px] text-[#666666] cursor-pointer select-none">
+                                    <input type="checkbox" class="mt-1 accent-[#E55472] cursor-pointer">
+                                    <span>Save my name, email, and website in this browser for the next time I
+                                        comment.</span>
+                                </label>
+
+                                <div class="pt-2">
+                                    <button type="submit"
+                                        class="bg-[#E55472] hover:bg-[#333333] text-white text-[12px] font-semibold uppercase tracking-[0.06em] px-6 sm:px-7 py-3 sm:py-3.5 transition-colors cursor-pointer">
+                                        SUBMIT
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. SHIPPING PANEL -->
+                <div id="pd-panel-shipping" class="pd-tab-panel hidden text-left">
+                    <h3
+                        class="inline-block text-[18px] sm:text-[21px] font-normal text-[#222222] pb-2.5 border-b border-[#EFEFEF] pr-10 sm:pr-12 mb-4 sm:mb-5">
+                        Shipping policy for our store
+                    </h3>
+
+                    <p class="text-[13px] sm:text-[14px] text-[#555555] leading-[1.85]">
+                        We pack every order carefully so stems and arrangements stay protected in transit. Orders are
+                        processed
+                        promptly with clear dispatch updates and reliable delivery timelines.
+                    </p>
+
+                    <ul
+                        class="mt-4 sm:mt-5 space-y-2 sm:space-y-2.5 text-[13px] sm:text-[14px] text-[#666666] list-disc pl-5">
+                        <li>1-2 business days (Typically by end of day)</li>
+                        <li>30 days money back guaranty</li>
+                        <li>24/7 live support</li>
+                        <li>Protective floral wrap for safe transit</li>
+                        <li>Order status updates from dispatch to doorstep</li>
+                        <li>Careful handling for gift and home deliveries</li>
+                    </ul>
+
+                    <p class="mt-4 sm:mt-5 text-[13px] sm:text-[14px] text-[#555555] leading-[1.85]">
+                        Need help with a delivery window or special gift request? Reach out to our support team anytime
+                        before
+                        dispatch and we will assist promptly.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. RELATED PRODUCTS (8 Images, 1 per row on Mobile, Loop Scroll, Hover Arrows + Finger Swipe, Click = Refresh Only) -->
+        <section id="related-products-section"
+            class="group/rel max-w-[1300px] mx-auto px-4 sm:px-6 pt-10 sm:pt-16 pb-6">
+            <div class="text-center mb-7 sm:mb-10">
+                <h2 class="text-[22px] sm:text-[34px] font-extrabold text-[#111111] lowercase tracking-tight">
+                    related products
+                </h2>
+                <div class="w-[65px] sm:w-[85px] h-[2.5px] bg-[#E55472] mx-auto mt-2 sm:mt-2.5"></div>
+            </div>
+
+            <div class="relative">
+                <button id="rel-prev-btn" type="button" aria-label="Scroll related products left"
+                    class="opacity-0 group-hover/rel:opacity-100 transition-opacity duration-200 flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 bg-white border border-gray-200 hover:border-[#E55472] hover:text-[#E55472] text-[#333333] shadow-md cursor-pointer absolute top-[38%] left-1 sm:-left-4 z-20">
+                    &lsaquo;
+                </button>
+
+                <button id="rel-next-btn" type="button" aria-label="Scroll related products right"
+                    class="opacity-0 group-hover/rel:opacity-100 transition-opacity duration-200 flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 bg-white border border-gray-200 hover:border-[#E55472] hover:text-[#E55472] text-[#333333] shadow-md cursor-pointer absolute top-[38%] right-1 sm:-right-4 z-20">
+                    &rsaquo;
+                </button>
+
+                <div id="rel-slider-viewport"
+                    class="overflow-hidden cursor-grab active:cursor-grabbing select-none touch-pan-y">
+                    <div id="rel-slider-track" class="flex transition-transform duration-400 ease-out">
+
+                        <!-- 1 -->
+                        <div class="rel-item shrink-0 w-full sm:w-1/2 lg:w-1/4 px-1 sm:px-4 text-left sm:text-center">
+                            <div
+                                class="relative bg-[#F9F9F9] overflow-hidden aspect-[4/4.6] sm:aspect-[4/5.2] flex items-center justify-center">
+                                <span
+                                    class="absolute top-3 sm:top-5 left-0 z-10 bg-[#8DC645] text-white text-[11px] sm:text-[13px] font-bold px-2.5 sm:px-3.5 py-1 sm:py-1.5 leading-none">10%</span>
+                                <a href="#" data-refresh-only class="block w-full h-full">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/1.png"
+                                        alt="Pink Flower Tree" class="w-full h-full object-cover">
+                                </a>
+                            </div>
+                            <div class="mt-2.5 text-[11px] text-[#999999] tracking-wider">
+                                &#9734;&#9734;&#9734;&#9734;&#9734;</div>
+                            <h3
+                                class="mt-1 text-[12px] sm:text-[13px] font-normal uppercase tracking-[0.04em] text-[#333333] truncate">
+                                <a href="#" data-refresh-only class="hover:text-[#E55472] transition">PINK FLOWER
+                                    TREE</a>
+                            </h3>
+                            <div class="mt-1.5 pt-1.5 border-t border-gray-100 text-[13px] sm:text-[14px] space-x-1.5">
+                                <span class="font-medium text-[#555555]">$18.00</span>
+                                <span class="text-gray-400 line-through text-[11.5px] sm:text-[12.5px]">$21.00</span>
+                            </div>
+                        </div>
+
+                        <!-- 2 -->
+                        <div class="rel-item shrink-0 w-full sm:w-1/2 lg:w-1/4 px-1 sm:px-4 text-left sm:text-center">
+                            <div
+                                class="relative bg-[#F9F9F9] overflow-hidden aspect-[4/4.6] sm:aspect-[4/5.2] flex items-center justify-center">
+                                <span
+                                    class="absolute top-3 sm:top-5 left-0 z-10 bg-[#E55472] text-white text-[11px] sm:text-[13px] font-bold px-2.5 sm:px-3.5 py-1 sm:py-1.5 leading-none">HOT</span>
+                                <a href="#" data-refresh-only class="block w-full h-full">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/2.png"
+                                        alt="Premium Joyful" class="w-full h-full object-cover">
+                                </a>
+                            </div>
+                            <div class="mt-2.5 text-[11px] text-[#999999] tracking-wider">
+                                &#9734;&#9734;&#9734;&#9734;&#9734;</div>
+                            <h3
+                                class="mt-1 text-[12px] sm:text-[13px] font-normal uppercase tracking-[0.04em] text-[#333333] truncate">
+                                <a href="#" data-refresh-only class="hover:text-[#E55472] transition">PREMIUM JOYFUL</a>
+                            </h3>
+                            <div class="mt-1.5 pt-1.5 border-t border-gray-100 text-[13px] sm:text-[14px]">
+                                <span class="font-medium text-[#555555]">$18.00</span>
+                            </div>
+                        </div>
+
+                        <!-- 3 -->
+                        <div class="rel-item shrink-0 w-full sm:w-1/2 lg:w-1/4 px-1 sm:px-4 text-left sm:text-center">
+                            <div
+                                class="relative bg-[#F9F9F9] overflow-hidden aspect-[4/4.6] sm:aspect-[4/5.2] flex items-center justify-center">
+                                <span
+                                    class="absolute top-3 sm:top-5 left-0 z-10 bg-[#8DC645] text-white text-[11px] sm:text-[13px] font-bold px-2.5 sm:px-3.5 py-1 sm:py-1.5 leading-none">12%</span>
+                                <a href="#" data-refresh-only class="block w-full h-full">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/3.png"
+                                        alt="The White Rose" class="w-full h-full object-cover">
+                                </a>
+                            </div>
+                            <div class="mt-2.5 text-[11px] text-[#999999] tracking-wider">
+                                &#9734;&#9734;&#9734;&#9734;&#9734;</div>
+                            <h3
+                                class="mt-1 text-[12px] sm:text-[13px] font-normal uppercase tracking-[0.04em] text-[#333333] truncate">
+                                <a href="#" data-refresh-only class="hover:text-[#E55472] transition">THE WHITE ROSE</a>
+                            </h3>
+                            <div class="mt-1.5 pt-1.5 border-t border-gray-100 text-[13px] sm:text-[14px] space-x-1.5">
+                                <span class="font-medium text-[#555555]">$16.00</span>
+                                <span class="text-gray-400 line-through text-[11.5px] sm:text-[12.5px]">$19.00</span>
+                            </div>
+                        </div>
+
+                        <!-- 4 -->
+                        <div class="rel-item shrink-0 w-full sm:w-1/2 lg:w-1/4 px-1 sm:px-4 text-left sm:text-center">
+                            <div
+                                class="relative bg-[#F9F9F9] overflow-hidden aspect-[4/4.6] sm:aspect-[4/5.2] flex items-center justify-center">
+                                <span
+                                    class="absolute top-3 sm:top-5 left-0 z-10 bg-[#E55472] text-white text-[11px] sm:text-[13px] font-bold px-2.5 sm:px-3.5 py-1 sm:py-1.5 leading-none">HOT</span>
+                                <a href="#" data-refresh-only class="block w-full h-full">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/4.png"
+                                        alt="Red Rose Bouquet" class="w-full h-full object-cover">
+                                </a>
+                            </div>
+                            <div class="mt-2.5 text-[11px] text-[#999999] tracking-wider">
+                                &#9734;&#9734;&#9734;&#9734;&#9734;</div>
+                            <h3
+                                class="mt-1 text-[12px] sm:text-[13px] font-normal uppercase tracking-[0.04em] text-[#333333] truncate">
+                                <a href="#" data-refresh-only class="hover:text-[#E55472] transition">RED ROSE
+                                    BOUQUET</a>
+                            </h3>
+                            <div class="mt-1.5 pt-1.5 border-t border-gray-100 text-[13px] sm:text-[14px]">
+                                <span class="font-medium text-[#555555]">$20.00</span>
+                            </div>
+                        </div>
+
+                        <!-- 5 -->
+                        <div class="rel-item shrink-0 w-full sm:w-1/2 lg:w-1/4 px-1 sm:px-4 text-left sm:text-center">
+                            <div
+                                class="relative bg-[#F9F9F9] overflow-hidden aspect-[4/4.6] sm:aspect-[4/5.2] flex items-center justify-center">
+                                <span
+                                    class="absolute top-3 sm:top-5 left-0 z-10 bg-[#E55472] text-white text-[11px] sm:text-[13px] font-bold px-2.5 sm:px-3.5 py-1 sm:py-1.5 leading-none">HOT</span>
+                                <a href="#" data-refresh-only class="block w-full h-full">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/5.png"
+                                        alt="Heart's Desire" class="w-full h-full object-cover">
+                                </a>
+                            </div>
+                            <div class="mt-2.5 text-[11px] text-[#999999] tracking-wider">
+                                &#9734;&#9734;&#9734;&#9734;&#9734;</div>
+                            <h3
+                                class="mt-1 text-[12px] sm:text-[13px] font-normal uppercase tracking-[0.04em] text-[#333333] truncate">
+                                <a href="#" data-refresh-only class="hover:text-[#E55472] transition">HEART'S DESIRE</a>
+                            </h3>
+                            <div class="mt-1.5 pt-1.5 border-t border-gray-100 text-[13px] sm:text-[14px]">
+                                <span class="font-medium text-[#555555]">$15.00</span>
+                            </div>
+                        </div>
+
+                        <!-- 6 -->
+                        <div class="rel-item shrink-0 w-full sm:w-1/2 lg:w-1/4 px-1 sm:px-4 text-left sm:text-center">
+                            <div
+                                class="relative bg-[#F9F9F9] overflow-hidden aspect-[4/4.6] sm:aspect-[4/5.2] flex items-center justify-center">
+                                <span
+                                    class="absolute top-3 sm:top-5 left-0 z-10 bg-[#8DC645] text-white text-[11px] sm:text-[13px] font-bold px-2.5 sm:px-3.5 py-1 sm:py-1.5 leading-none">15%</span>
+                                <a href="#" data-refresh-only class="block w-full h-full">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/6.png"
+                                        alt="Assorted Roses" class="w-full h-full object-cover">
+                                </a>
+                            </div>
+                            <div class="mt-2.5 text-[11px] text-[#999999] tracking-wider">
+                                &#9734;&#9734;&#9734;&#9734;&#9734;</div>
+                            <h3
+                                class="mt-1 text-[12px] sm:text-[13px] font-normal uppercase tracking-[0.04em] text-[#333333] truncate">
+                                <a href="#" data-refresh-only class="hover:text-[#E55472] transition">ASSORTED ROSES</a>
+                            </h3>
+                            <div class="mt-1.5 pt-1.5 border-t border-gray-100 text-[13px] sm:text-[14px] space-x-1.5">
+                                <span class="font-medium text-[#555555]">$17.00</span>
+                                <span class="text-gray-400 line-through text-[11.5px] sm:text-[12.5px]">$20.00</span>
+                            </div>
+                        </div>
+
+                        <!-- 7 -->
+                        <div class="rel-item shrink-0 w-full sm:w-1/2 lg:w-1/4 px-1 sm:px-4 text-left sm:text-center">
+                            <div
+                                class="relative bg-[#F9F9F9] overflow-hidden aspect-[4/4.6] sm:aspect-[4/5.2] flex items-center justify-center">
+                                <span
+                                    class="absolute top-3 sm:top-5 left-0 z-10 bg-[#8DC645] text-white text-[11px] sm:text-[13px] font-bold px-2.5 sm:px-3.5 py-1 sm:py-1.5 leading-none">10%</span>
+                                <a href="#" data-refresh-only class="block w-full h-full">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/7.png"
+                                        alt="Spring Tulip Mix" class="w-full h-full object-cover">
+                                </a>
+                            </div>
+                            <div class="mt-2.5 text-[11px] text-[#999999] tracking-wider">
+                                &#9734;&#9734;&#9734;&#9734;&#9734;</div>
+                            <h3
+                                class="mt-1 text-[12px] sm:text-[13px] font-normal uppercase tracking-[0.04em] text-[#333333] truncate">
+                                <a href="#" data-refresh-only class="hover:text-[#E55472] transition">SPRING TULIP
+                                    MIX</a>
+                            </h3>
+                            <div class="mt-1.5 pt-1.5 border-t border-gray-100 text-[13px] sm:text-[14px] space-x-1.5">
+                                <span class="font-medium text-[#555555]">$22.00</span>
+                                <span class="text-gray-400 line-through text-[11.5px] sm:text-[12.5px]">$26.00</span>
+                            </div>
+                        </div>
+
+                        <!-- 8 -->
+                        <div class="rel-item shrink-0 w-full sm:w-1/2 lg:w-1/4 px-1 sm:px-4 text-left sm:text-center">
+                            <div
+                                class="relative bg-[#F9F9F9] overflow-hidden aspect-[4/4.6] sm:aspect-[4/5.2] flex items-center justify-center">
+                                <span
+                                    class="absolute top-3 sm:top-5 left-0 z-10 bg-[#E55472] text-white text-[11px] sm:text-[13px] font-bold px-2.5 sm:px-3.5 py-1 sm:py-1.5 leading-none">HOT</span>
+                                <a href="#" data-refresh-only class="block w-full h-full">
+                                    <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/8.png"
+                                        alt="Blue Rose Bouquet" class="w-full h-full object-cover">
+                                </a>
+                            </div>
+                            <div class="mt-2.5 text-[11px] text-[#999999] tracking-wider">
+                                &#9734;&#9734;&#9734;&#9734;&#9734;</div>
+                            <h3
+                                class="mt-1 text-[12px] sm:text-[13px] font-normal uppercase tracking-[0.04em] text-[#333333] truncate">
+                                <a href="#" data-refresh-only class="hover:text-[#E55472] transition">BLUE ROSE
+                                    BOUQUET</a>
+                            </h3>
+                            <div class="mt-1.5 pt-1.5 border-t border-gray-100 text-[13px] sm:text-[14px]">
+                                <span class="font-medium text-[#555555]">$19.00</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer"></footer>
+
+    <!-- Added to Cart Modal -->
+    <div id="cart-modal"
+        class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/60 px-4 opacity-0 transition-opacity duration-200"
+        role="dialog" aria-modal="true" aria-labelledby="cart-modal-title">
+        <div id="cart-modal-card"
+            class="relative w-full max-w-[680px] bg-white shadow-2xl p-6 sm:p-8 scale-95 transition-transform duration-200">
+            <button id="cart-modal-close" type="button" aria-label="Close modal"
+                class="absolute top-3.5 right-3.5 w-8 h-8 bg-[#E55472] hover:bg-[#333333] text-white flex items-center justify-center text-sm font-bold transition-colors cursor-pointer">
+                &times;
+            </button>
+            <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 pt-2">
+                <div class="w-[150px] h-[170px] bg-[#F9F9F9] shrink-0 overflow-hidden flex items-center justify-center">
+                    <img id="cart-modal-img" src="" alt="" class="w-full h-full object-cover">
+                </div>
+                <div class="text-center sm:text-left flex-1">
+                    <h3 id="cart-modal-title" class="text-[22px] font-medium text-[#333333]"></h3>
+                    <p
+                        class="mt-2.5 text-[14.5px] text-[#444444] flex items-center justify-center sm:justify-start gap-2">
+                        <span class="text-[#28A745] font-bold">&#10003;</span>
+                        <span>Successfully added to your Cart</span>
+                    </p>
+                    <div class="mt-5 flex flex-wrap items-center justify-center sm:justify-start gap-3">
+                        <a href="/cart.html"
+                            class="bg-[#E55472] hover:bg-[#333333] text-white text-[13.5px] font-medium px-6 py-2.5 transition-colors">
+                            View Cart
+                        </a>
+                        <a href="/checkout.html"
+                            class="bg-[#444444] hover:bg-[#E55472] text-white text-[13.5px] font-medium px-6 py-2.5 transition-colors">
+                            Checkout
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-7 pt-5 border-t border-gray-100 text-center">
+                <p class="text-[14px] text-[#555555] leading-relaxed">
+                    We want to give you 10% discount for your first order,<br>
+                    Use (<strong class="font-semibold text-[#333333]">fiama10</strong>) discount code at checkout
+                </p>
+                <div
+                    class="mt-4 flex flex-wrap items-center justify-center gap-2 text-[11px] font-bold tracking-wider uppercase select-none">
+                    <span class="px-2.5 py-1 border border-gray-200 text-[#1A1F71] bg-gray-50">VISA</span>
+                    <span class="px-2.5 py-1 border border-gray-200 text-[#003087] bg-gray-50">PayPal</span>
+                    <span class="px-2.5 py-1 border border-gray-200 text-[#006FCF] bg-gray-50">AMEX</span>
+                    <span class="px-2.5 py-1 border border-gray-200 text-[#EB001B] bg-gray-50">Mastercard</span>
+                    <span class="px-2.5 py-1 border border-gray-200 text-[#7A297B] bg-gray-50">DISCOVER</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div id="quick-view-modal"
+        class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/60 px-4 py-6 overflow-y-auto opacity-0 transition-opacity duration-200"
+        role="dialog" aria-modal="true" aria-labelledby="qv-title">
+        <div id="quick-view-card"
+            class="relative w-full max-w-[920px] bg-white shadow-2xl p-5 sm:p-8 scale-95 transition-transform duration-200 my-auto">
+            <button id="qv-close" type="button" aria-label="Close quick view"
+                class="absolute top-3.5 right-3.5 w-8 h-8 bg-[#E55472] hover:bg-[#333333] text-white flex items-center justify-center text-sm font-bold transition-colors cursor-pointer z-10">
+                &times;
+            </button>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-7 md:gap-8 items-start">
+                <div class="md:col-span-6 bg-[#F9F9F9] aspect-[4/4.6] flex items-center justify-center overflow-hidden">
+                    <img id="qv-img" src="" alt="" class="w-full h-full object-cover">
+                </div>
+                <div class="md:col-span-6 text-left pt-1">
+                    <h3 id="qv-title" class="text-[24px] sm:text-[26px] font-medium text-[#333333] leading-snug pr-8">
+                    </h3>
+                    <div class="mt-2.5 flex flex-wrap items-center gap-3">
+                        <span id="qv-price" class="text-[20px] font-semibold text-[#E55472]"></span>
+                        <span id="qv-old-price" class="text-[15px] text-gray-400 line-through"></span>
+                        <span class="text-[12.5px] text-[#777777] flex items-center gap-1.5">
+                            <span class="text-[#E55472] tracking-tight">&#9734;&#9734;&#9734;&#9734;&#9734;</span>
+                            <span>( 95 Reviews )</span>
+                        </span>
+                    </div>
+                    <p class="mt-4 text-[13.5px] sm:text-[14px] text-[#666666] leading-[1.7]">
+                        Fresh seasonal blooms arranged carefully for natural presentation, gifting, and everyday space
+                        styling.
+                    </p>
+                    <div class="mt-5">
+                        <p class="text-[13.5px] font-medium text-[#333333] mb-2">Color</p>
+                        <div id="qv-colors" class="flex items-center gap-2.5">
+                            <button type="button" data-qv-color
+                                class="w-4 h-4 rounded-full bg-[#E55472] ring-2 ring-offset-2 ring-[#E55472] cursor-pointer"></button>
+                            <button type="button" data-qv-color
+                                class="w-4 h-4 rounded-full bg-[#58A55C] cursor-pointer"></button>
+                            <button type="button" data-qv-color
+                                class="w-4 h-4 rounded-full bg-[#6C5CE7] cursor-pointer"></button>
+                            <button type="button" data-qv-color
+                                class="w-4 h-4 rounded-full bg-[#F1F1F1] border border-gray-300 cursor-pointer"></button>
+                            <button type="button" data-qv-color
+                                class="w-4 h-4 rounded-full bg-[#E11D48] cursor-pointer"></button>
+                            <button type="button" data-qv-color
+                                class="w-4 h-4 rounded-full bg-[#FACC15] cursor-pointer"></button>
+                        </div>
+                    </div>
+                    <div class="mt-5">
+                        <p class="text-[13.5px] font-medium text-[#333333] mb-2">Size</p>
+                        <div id="qv-sizes" class="flex flex-wrap items-center gap-4 text-[13px] text-[#555555]">
+                            <button type="button" data-qv-size="S"
+                                class="hover:text-[#E55472] font-semibold text-[#E55472] cursor-pointer">S</button>
+                            <button type="button" data-qv-size="M"
+                                class="hover:text-[#E55472] cursor-pointer">M</button>
+                            <button type="button" data-qv-size="L"
+                                class="hover:text-[#E55472] cursor-pointer">L</button>
+                            <button type="button" data-qv-size="XL"
+                                class="hover:text-[#E55472] cursor-pointer">XL</button>
+                            <button type="button" data-qv-size="XXL"
+                                class="hover:text-[#E55472] cursor-pointer">XXL</button>
+                        </div>
+                    </div>
+                    <div class="mt-6 flex flex-wrap items-center gap-3">
+                        <div class="flex items-center border border-gray-200 h-[44px] px-2">
+                            <button id="qv-qty-minus" type="button" aria-label="Decrease quantity"
+                                class="w-7 h-full flex items-center justify-center text-[#555555] hover:text-[#E55472] cursor-pointer">-</button>
+                            <span id="qv-qty-val"
+                                class="w-9 text-center text-[13.5px] font-medium text-[#333333]">02</span>
+                            <button id="qv-qty-plus" type="button" aria-label="Increase quantity"
+                                class="w-7 h-full flex items-center justify-center text-[#555555] hover:text-[#E55472] cursor-pointer">+</button>
+                        </div>
+                        <button id="qv-add-to-cart" type="button"
+                            class="h-[44px] px-7 bg-[#E55472] hover:bg-[#333333] text-white text-[12.5px] font-semibold uppercase tracking-wider transition-colors cursor-pointer">
+                            ADD TO CART
+                        </button>
+                        <button id="qv-wishlist-btn" type="button" aria-label="Add to wishlist"
+                            class="w-[44px] h-[44px] border border-gray-200 hover:border-[#E55472] hover:text-[#E55472] text-[#555555] flex items-center justify-center transition-colors cursor-pointer">
+                            &#9825;
+                        </button>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-100 flex items-center gap-3.5 text-[#555555]">
+                        <span class="font-medium text-[13px] text-[#333333]">Share:</span>
+                        <a href="#" aria-label="Facebook" class="hover:text-[#E55472] transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="hover:text-[#E55472] transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Pinterest" class="hover:text-[#E55472] transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M8 20l4-9" />
+                                <path
+                                    d="M10.7 14c.437 1.263 1.43 2 2.55 2c2.071 0 3.75-1.554 3.75-4a5 5 0 1 0-9.7 1.7" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="hover:text-[#E55472] transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/src/js/main.js"></script>
+
+</body>
+
+</html>

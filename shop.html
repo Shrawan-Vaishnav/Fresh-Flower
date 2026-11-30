@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop - Fiama.</title>
+
+  <!-- Montserrat Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-white text-gray-800 antialiased">
+
+  <!-- Header (Responsive Mobile Drawer in header.js) -->
+  <header id="header"></header>
+
+  <!-- Main Content -->
+  <main id="app">
+
+    <!-- 1. BREADCRUMB BANNER -->
+    <section class="w-full bg-[#F5F5F5] py-12 sm:py-16">
+      <div class="max-w-[1300px] mx-auto px-4 sm:px-6 text-center">
+        <h1 class="text-[28px] sm:text-[34px] font-bold text-[#222222] tracking-tight">
+          Shop
+        </h1>
+        <nav aria-label="Breadcrumb" class="mt-2 flex items-center justify-center gap-2 text-[12.5px] text-[#555555]">
+          <a href="/index.html" class="hover:text-[#E55472] transition-colors">Home</a>
+          <span>&gt;</span>
+          <span class="text-[#222222] font-medium">Shop Left Sidebar</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 2. LEFT SIDEBAR + RIGHT PRODUCT GRID -->
+    <section class="max-w-[1300px] mx-auto px-4 sm:px-6 pt-10 sm:pt-12 lg:pt-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-start">
+
+        <!-- LEFT SIDEBAR (Mobile par neeche order-2, Desktop par left order-1) -->
+        <aside class="order-2 lg:order-1 lg:col-span-3 space-y-9">
+
+          <!-- Search Box -->
+          <form id="shop-search-form"
+            class="flex items-center justify-between border border-gray-200 h-[40px] px-3.5 w-full focus-within:border-[#E55472]">
+            <input id="shop-search-input" type="text" placeholder="Search your keyword..."
+              class="w-full text-[12.5px] text-[#555555] placeholder:text-gray-400 outline-none bg-transparent">
+            <button type="submit" aria-label="Search" class="text-gray-400 hover:text-[#E55472] cursor-pointer pl-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.35-4.35" />
+              </svg>
+            </button>
+          </form>
+
+          <!-- Price -->
+          <div class="pb-7 border-b border-gray-200">
+            <h3 class="text-[16px] font-semibold text-[#222222] mb-4">Price</h3>
+            <div class="flex items-center justify-between text-[13px] text-[#555555] mb-4">
+              <span>Your range:</span>
+              <span id="shop-price-range-text" class="font-medium text-[#333333]">$50 - $1500</span>
+            </div>
+
+            <div class="relative h-5 flex items-center select-none">
+              <div class="w-full h-[3px] bg-[#666666] rounded-full relative">
+                <div id="shop-price-fill"
+                  class="h-full bg-[#E55472] rounded-full absolute top-0 left-0 right-0"></div>
+              </div>
+
+              <input id="shop-price-min" type="range" min="50" max="5000" step="1" value="50" aria-label="Minimum price"
+                class="appearance-none bg-transparent absolute inset-0 w-full h-full z-20 cursor-pointer pointer-events-none [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-4 [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-[#E55472] [&::-webkit-slider-thumb]:pointer-events-auto [&::-webkit-slider-thumb]:cursor-pointer [&::-moz-range-thumb]:w-4 [&::-moz-range-thumb]:h-4 [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:bg-[#E55472] [&::-moz-range-thumb]:pointer-events-auto [&::-moz-range-thumb]:cursor-pointer">
+
+              <input id="shop-price-max" type="range" min="50" max="5000" step="1" value="1500" aria-label="Maximum price"
+                class="appearance-none bg-transparent absolute inset-0 w-full h-full z-30 cursor-pointer pointer-events-none [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-4 [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-[#E55472] [&::-webkit-slider-thumb]:pointer-events-auto [&::-webkit-slider-thumb]:cursor-pointer [&::-moz-range-thumb]:w-4 [&::-moz-range-thumb]:h-4 [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:bg-[#E55472] [&::-moz-range-thumb]:pointer-events-auto [&::-moz-range-thumb]:cursor-pointer">
+            </div>
+          </div>
+
+          <!-- Categories -->
+          <div class="pb-7 border-b border-gray-200">
+            <h3 class="text-[16px] font-semibold text-[#222222] mb-4">Categories</h3>
+            <ul class="space-y-2.5 text-[13.5px] text-[#666666]">
+              <li><span class="hover:text-[#E55472] transition-colors cursor-pointer">Clothing</span></li>
+              <li><span class="hover:text-[#E55472] transition-colors cursor-pointer">Bags</span></li>
+              <li><span class="hover:text-[#E55472] transition-colors cursor-pointer">Shoes</span></li>
+              <li><span class="hover:text-[#E55472] transition-colors cursor-pointer">Jewelry</span></li>
+              <li><span class="hover:text-[#E55472] transition-colors cursor-pointer">Accessories</span></li>
+              <li><span class="hover:text-[#E55472] transition-colors cursor-pointer">Food / Drink Store</span></li>
+              <li><span class="hover:text-[#E55472] transition-colors cursor-pointer">Gift Store</span></li>
+              <li><span class="hover:text-[#E55472] transition-colors cursor-pointer">Accessories</span></li>
+              <li><span class="hover:text-[#E55472] transition-colors cursor-pointer">Watch</span></li>
+              <li><span class="hover:text-[#E55472] transition-colors cursor-pointer">Uncategorized</span></li>
+              <li><span class="hover:text-[#E55472] transition-colors cursor-pointer">Other</span></li>
+            </ul>
+          </div>
+
+          <!-- Color -->
+          <div class="pb-7 border-b border-gray-200">
+            <h3 class="text-[16px] font-semibold text-[#222222] mb-4">Color</h3>
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="w-4 h-4 rounded-full bg-[#E55472] hover:scale-110 transition-transform cursor-pointer"></span>
+              <span class="w-4 h-4 rounded-full bg-[#8DC645] hover:scale-110 transition-transform cursor-pointer"></span>
+              <span class="w-4 h-4 rounded-full bg-[#6C5CE7] hover:scale-110 transition-transform cursor-pointer"></span>
+              <span class="w-4 h-4 rounded-full bg-white border border-gray-300 hover:scale-110 transition-transform cursor-pointer"></span>
+              <span class="w-4 h-4 rounded-full bg-[#FF0000] hover:scale-110 transition-transform cursor-pointer"></span>
+              <span class="w-4 h-4 rounded-full bg-[#FFFF00] hover:scale-110 transition-transform cursor-pointer"></span>
+            </div>
+          </div>
+
+          <!-- Size -->
+          <div class="pb-7 border-b border-gray-200">
+            <h3 class="text-[16px] font-semibold text-[#222222] mb-4">Size</h3>
+            <div class="flex items-center gap-3.5 text-[13px] text-[#555555]">
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">S</span>
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">M</span>
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">L</span>
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">XL</span>
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">XXL</span>
+            </div>
+          </div>
+
+          <!-- Tags -->
+          <div>
+            <h3 class="text-[16px] font-semibold text-[#222222] mb-4">Tags</h3>
+            <p class="text-[13px] text-[#666666] leading-[1.9]">
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">Popular</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">desgin</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">ux</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">usability</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">develop</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">icon</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">Car</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">Service</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">Repairs</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">Auto Parts</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">Oil</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">Dealer</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">Oil Change</span> /
+              <span class="hover:text-[#E55472] transition-colors cursor-pointer">Body Color</span>
+            </p>
+          </div>
+
+        </aside>
+
+        <!-- RIGHT MAIN COLUMN: TOOLBAR + GRID + PAGINATION (Mobile par pehle order-1, Desktop par right order-2) -->
+        <div class="order-1 lg:order-2 lg:col-span-9">
+
+          <!-- Top Toolbar (Mobile par centered stack, Desktop par left-right) -->
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mb-8 text-center sm:text-left">
+            <span id="shop-result-count" class="text-[13.5px] text-[#555555]">
+              Showing 9 of 20 results
+            </span>
+
+            <div class="flex items-center justify-center gap-3">
+              <select id="shop-sort" aria-label="Sort products"
+                class="h-[40px] px-4 border border-gray-200 text-[12.5px] text-[#555555] bg-white outline-none focus:border-[#E55472] cursor-pointer">
+                <option value="default">Default sorting</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+
+              <button id="shop-grid-btn" type="button" aria-label="Grid view"
+                class="w-[40px] h-[40px] flex items-center justify-center bg-[#E55472] text-white transition-colors cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <rect x="3" y="3" width="7" height="7" />
+                  <rect x="14" y="3" width="7" height="7" />
+                  <rect x="3" y="14" width="7" height="7" />
+                  <rect x="14" y="14" width="7" height="7" />
+                </svg>
+              </button>
+
+              <button id="shop-list-btn" type="button" aria-label="List view"
+                class="w-[40px] h-[40px] flex items-center justify-center border border-gray-200 text-[#666666] hover:border-[#E55472] hover:text-[#E55472] transition-colors cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <line x1="8" y1="6" x2="21" y2="6" />
+                  <line x1="8" y1="12" x2="21" y2="12" />
+                  <line x1="8" y1="18" x2="21" y2="18" />
+                  <line x1="3" y1="6" x2="3.01" y2="6" />
+                  <line x1="3" y1="12" x2="3.01" y2="12" />
+                  <line x1="3" y1="18" x2="3.01" y2="18" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- PRODUCTS CONTAINER (9 in Grid, 3 in List) -->
+          <div id="shop-products-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-10">
+          </div>
+
+          <!-- Pagination -->
+          <div id="shop-pagination" class="mt-14 pt-4 flex items-center justify-center gap-2">
+            <button type="button" data-page="prev" aria-label="Previous page"
+              class="w-9 h-9 rounded-full border border-gray-200 text-[#666666] hover:border-[#E55472] hover:text-[#E55472] text-[13px] flex items-center justify-center transition-colors cursor-pointer">
+              &lsaquo;
+            </button>
+            <button type="button" data-page="1"
+              class="shop-page-num w-9 h-9 rounded-full border border-gray-200 text-[#555555] hover:border-[#E55472] hover:text-[#E55472] text-[13px] flex items-center justify-center transition-colors cursor-pointer">
+              1
+            </button>
+            <button type="button" data-page="2"
+              class="shop-page-num w-9 h-9 rounded-full bg-[#E55472] text-white text-[13px] font-medium flex items-center justify-center transition-colors cursor-pointer">
+              2
+            </button>
+            <button type="button" data-page="3"
+              class="shop-page-num w-9 h-9 rounded-full border border-gray-200 text-[#555555] hover:border-[#E55472] hover:text-[#E55472] text-[13px] flex items-center justify-center transition-colors cursor-pointer">
+              3
+            </button>
+            <button type="button" data-page="..."
+              class="shop-page-num w-9 h-9 rounded-full border border-gray-200 text-[#555555] hover:border-[#E55472] hover:text-[#E55472] text-[13px] flex items-center justify-center transition-colors cursor-pointer">
+              ...
+            </button>
+            <button type="button" data-page="next" aria-label="Next page"
+              class="w-9 h-9 rounded-full border border-gray-200 text-[#666666] hover:border-[#E55472] hover:text-[#E55472] text-[13px] flex items-center justify-center transition-colors cursor-pointer">
+              &rsaquo;
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer"></footer>
+
+  <!-- Added to Cart Modal -->
+  <div id="cart-modal"
+    class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/60 px-4 opacity-0 transition-opacity duration-200"
+    role="dialog" aria-modal="true" aria-labelledby="cart-modal-title">
+    <div id="cart-modal-card"
+      class="relative w-full max-w-[680px] bg-white shadow-2xl p-6 sm:p-8 scale-95 transition-transform duration-200">
+      <button id="cart-modal-close" type="button" aria-label="Close modal"
+        class="absolute top-3.5 right-3.5 w-8 h-8 bg-[#E55472] hover:bg-[#333333] text-white flex items-center justify-center text-sm font-bold transition-colors cursor-pointer">
+        &times;
+      </button>
+      <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 pt-2">
+        <div class="w-[150px] h-[170px] bg-[#F9F9F9] shrink-0 overflow-hidden flex items-center justify-center">
+          <img id="cart-modal-img" src="" alt="" class="w-full h-full object-cover">
+        </div>
+        <div class="text-center sm:text-left flex-1">
+          <h3 id="cart-modal-title" class="text-[22px] font-medium text-[#333333]"></h3>
+          <p class="mt-2.5 text-[14.5px] text-[#444444] flex items-center justify-center sm:justify-start gap-2">
+            <span class="text-[#28A745] font-bold">&#10003;</span>
+            <span>Successfully added to your Cart</span>
+          </p>
+          <div class="mt-5 flex flex-wrap items-center justify-center sm:justify-start gap-3">
+            <a href="/cart.html"
+              class="bg-[#E55472] hover:bg-[#333333] text-white text-[13.5px] font-medium px-6 py-2.5 transition-colors">
+              View Cart
+            </a>
+            <a href="/checkout.html"
+              class="bg-[#444444] hover:bg-[#E55472] text-white text-[13.5px] font-medium px-6 py-2.5 transition-colors">
+              Checkout
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-7 pt-5 border-t border-gray-100 text-center">
+        <p class="text-[14px] text-[#555555] leading-relaxed">
+          We want to give you 10% discount for your first order,<br>
+          Use (<strong class="font-semibold text-[#333333]">fiama10</strong>) discount code at checkout
+        </p>
+        <div
+          class="mt-4 flex flex-wrap items-center justify-center gap-2 text-[11px] font-bold tracking-wider uppercase select-none">
+          <span class="px-2.5 py-1 border border-gray-200 text-[#1A1F71] bg-gray-50">VISA</span>
+          <span class="px-2.5 py-1 border border-gray-200 text-[#003087] bg-gray-50">PayPal</span>
+          <span class="px-2.5 py-1 border border-gray-200 text-[#006FCF] bg-gray-50">AMEX</span>
+          <span class="px-2.5 py-1 border border-gray-200 text-[#EB001B] bg-gray-50">Mastercard</span>
+          <span class="px-2.5 py-1 border border-gray-200 text-[#7A297B] bg-gray-50">DISCOVER</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick View Modal -->
+  <div id="quick-view-modal"
+    class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/60 px-4 py-6 overflow-y-auto opacity-0 transition-opacity duration-200"
+    role="dialog" aria-modal="true" aria-labelledby="qv-title">
+    <div id="quick-view-card"
+      class="relative w-full max-w-[920px] bg-white shadow-2xl p-5 sm:p-8 scale-95 transition-transform duration-200 my-auto">
+      <button id="qv-close" type="button" aria-label="Close quick view"
+        class="absolute top-3.5 right-3.5 w-8 h-8 bg-[#E55472] hover:bg-[#333333] text-white flex items-center justify-center text-sm font-bold transition-colors cursor-pointer z-10">
+        &times;
+      </button>
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-7 md:gap-8 items-start">
+        <div class="md:col-span-6 bg-[#F9F9F9] aspect-[4/4.6] flex items-center justify-center overflow-hidden">
+          <img id="qv-img" src="" alt="" class="w-full h-full object-cover">
+        </div>
+        <div class="md:col-span-6 text-left pt-1">
+          <h3 id="qv-title" class="text-[24px] sm:text-[26px] font-medium text-[#333333] leading-snug pr-8"></h3>
+          <div class="mt-2.5 flex flex-wrap items-center gap-3">
+            <span id="qv-price" class="text-[20px] font-semibold text-[#E55472]"></span>
+            <span id="qv-old-price" class="text-[15px] text-gray-400 line-through"></span>
+            <span class="text-[12.5px] text-[#777777] flex items-center gap-1.5">
+              <span class="text-[#E55472] tracking-tight">&#9734;&#9734;&#9734;&#9734;&#9734;</span>
+              <span>( 95 Reviews )</span>
+            </span>
+          </div>
+          <p class="mt-4 text-[13.5px] sm:text-[14px] text-[#666666] leading-[1.7]">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dignissimos repellendus repudiandae incidunt
+            quidem pariatur expedita, quo quis modi tempore non.
+          </p>
+          <div class="mt-5">
+            <p class="text-[13.5px] font-medium text-[#333333] mb-2">Color</p>
+            <div id="qv-colors" class="flex items-center gap-2.5">
+              <button type="button" data-qv-color
+                class="w-4 h-4 rounded-full bg-[#E55472] ring-2 ring-offset-2 ring-[#E55472] cursor-pointer"></button>
+              <button type="button" data-qv-color class="w-4 h-4 rounded-full bg-[#58A55C] cursor-pointer"></button>
+              <button type="button" data-qv-color class="w-4 h-4 rounded-full bg-[#6C5CE7] cursor-pointer"></button>
+              <button type="button" data-qv-color
+                class="w-4 h-4 rounded-full bg-[#F1F1F1] border border-gray-300 cursor-pointer"></button>
+              <button type="button" data-qv-color class="w-4 h-4 rounded-full bg-[#E11D48] cursor-pointer"></button>
+              <button type="button" data-qv-color class="w-4 h-4 rounded-full bg-[#FACC15] cursor-pointer"></button>
+            </div>
+          </div>
+          <div class="mt-5">
+            <p class="text-[13.5px] font-medium text-[#333333] mb-2">Size</p>
+            <div id="qv-sizes" class="flex flex-wrap items-center gap-4 text-[13px] text-[#555555]">
+              <button type="button" data-qv-size="S"
+                class="hover:text-[#E55472] font-semibold text-[#E55472] cursor-pointer">S</button>
+              <button type="button" data-qv-size="M" class="hover:text-[#E55472] cursor-pointer">M</button>
+              <button type="button" data-qv-size="L" class="hover:text-[#E55472] cursor-pointer">L</button>
+              <button type="button" data-qv-size="XL" class="hover:text-[#E55472] cursor-pointer">XL</button>
+              <button type="button" data-qv-size="XXL" class="hover:text-[#E55472] cursor-pointer">XXL</button>
+            </div>
+          </div>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <div class="flex items-center border border-gray-200 h-[44px] px-2">
+              <button id="qv-qty-minus" type="button" aria-label="Decrease quantity"
+                class="w-7 h-full flex items-center justify-center text-[#555555] hover:text-[#E55472] cursor-pointer">-</button>
+              <span id="qv-qty-val" class="w-9 text-center text-[13.5px] font-medium text-[#333333]">02</span>
+              <button id="qv-qty-plus" type="button" aria-label="Increase quantity"
+                class="w-7 h-full flex items-center justify-center text-[#555555] hover:text-[#E55472] cursor-pointer">+</button>
+            </div>
+            <button id="qv-add-to-cart" type="button"
+              class="h-[44px] px-7 bg-[#E55472] hover:bg-[#333333] text-white text-[12.5px] font-semibold uppercase tracking-wider transition-colors cursor-pointer">
+              ADD TO CART
+            </button>
+            <button id="qv-wishlist-btn" type="button" aria-label="Add to wishlist"
+              class="w-[44px] h-[44px] border border-gray-200 hover:border-[#E55472] hover:text-[#E55472] text-[#555555] flex items-center justify-center transition-colors cursor-pointer">
+              &#9825;
+            </button>
+          </div>
+          <div class="mt-6 pt-4 border-t border-gray-100 flex items-center gap-4 text-[13px] text-[#555555]">
+            <span class="font-medium text-[#333333]">Share:</span>
+            <a href="#" aria-label="Facebook" class="hover:text-[#E55472] transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Twitter" class="hover:text-[#E55472] transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Pinterest" class="hover:text-[#E55472] transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M8 20l4-9" />
+                <path d="M10.7 14c.437 1.263 1.43 2 2.55 2c2.071 0 3.75-1.554 3.75-4a5 5 0 1 0-9.7 1.7" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="hover:text-[#E55472] transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - Fiama.</title>
+
+  <!-- Montserrat Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-white text-[#333333] antialiased overflow-x-hidden font-['Montserrat',sans-serif]">
+
+  <!-- Header (Injected via /src/js/main.js) -->
+  <header id="header"></header>
+
+  <!-- Main Content -->
+  <main id="app">
+
+    <!-- 1. BREADCRUMB BANNER -->
+    <section class="w-full bg-[#EFEFEF] py-10 sm:py-14">
+      <div class="max-w-[1300px] mx-auto px-4 sm:px-6 text-center">
+        <h1 class="text-[28px] sm:text-[34px] font-bold text-[#111111] tracking-tight">
+          Account
+        </h1>
+        <nav aria-label="Breadcrumb"
+          class="mt-1.5 flex items-center justify-center gap-2 text-[12.5px] sm:text-[13px] text-[#333333]">
+          <a href="/index.html" class="hover:text-[#E55472] transition-colors">Home</a>
+          <span>&gt;</span>
+          <span class="font-medium text-[#111111]">Register</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 2. REGISTER YOUR ACCOUNT SECTION -->
+    <section class="max-w-[680px] mx-auto px-4 sm:px-6 pt-14 sm:pt-20 pb-20 text-center">
+
+      <h2 class="text-[36px] sm:text-[44px] font-bold text-[#111111] leading-[1.18]">
+        Register<br>Your Account
+      </h2>
+      <p class="mt-4 text-[14.5px] sm:text-[15.5px] text-[#666666] leading-[1.8]">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit.<br>
+        Sit aliquid, Non distinctio vel iste.
+      </p>
+
+      <form id="register-account-form" class="mt-10 space-y-4 text-left">
+        <input id="reg-first-name" type="text" placeholder="First Name"
+          class="w-full h-[54px] bg-[#F5F6F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+
+        <input id="reg-last-name" type="text" placeholder="Last Name"
+          class="w-full h-[54px] bg-[#F5F6F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+
+        <input id="reg-email" type="email" placeholder="Email*"
+          class="w-full h-[54px] bg-[#F5F6F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+
+        <input id="reg-password" type="password" placeholder="Password*"
+          class="w-full h-[54px] bg-[#F5F6F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+
+        <input id="reg-confirm-password" type="password" placeholder="Confirm Password*"
+          class="w-full h-[54px] bg-[#F5F6F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+
+        <div class="pt-3 space-y-3 text-[13.5px] sm:text-[14px] text-[#666666] leading-[1.7]">
+          <label class="flex items-start gap-2.5 cursor-pointer select-none">
+            <input id="reg-consent-marketing" type="checkbox"
+              class="mt-1 w-3.5 h-3.5 accent-[#E55472] cursor-pointer shrink-0">
+            <span>
+              I consent to Herboil processing my personal data in order to send personalized marketing material in
+              accordance with the consent form and the privacy policy.
+            </span>
+          </label>
+
+          <label class="flex items-start gap-2.5 cursor-pointer select-none">
+            <input id="reg-consent-privacy" type="checkbox"
+              class="mt-1 w-3.5 h-3.5 accent-[#E55472] cursor-pointer shrink-0">
+            <span>
+              By clicking &ldquo;create account&rdquo;, I consent to the privacy policy.
+            </span>
+          </label>
+        </div>
+
+        <div class="pt-4">
+          <button id="reg-submit-btn" type="submit"
+            class="h-[48px] px-10 bg-[#E55472] hover:bg-[#333333] text-white text-[16px] font-semibold uppercase tracking-wider transition-colors cursor-pointer">
+            CREATE ACCOUNT
+          </button>
+        </div>
+      </form>
+
+      <div class="mt-9 text-center space-y-3">
+        <p class="text-[14px] sm:text-[14.5px] text-[#555555]">
+          By creating an account, you agree to our:
+        </p>
+
+        <div class="flex items-center justify-center gap-3 text-[13px] sm:text-[15px] font-medium uppercase tracking-wider text-[#222222]">
+          <a href="/register.html" class="hover:text-[#E55472] transition-colors">TERMS OF CONDITIONS | PRIVACY POLICY</a>
+        </div>
+
+        <div class="pt-4">
+          <a href="/login.html"
+            class="text-[15px] sm:text-[17px] uppercase tracking-wider text-[#666666] hover:text-[#E55472] transition-colors">
+            ALREADY HAVE AN ACCOUNT ?
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer"></footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+
+</body>
+
+</html>

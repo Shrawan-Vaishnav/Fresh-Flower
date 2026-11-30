@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account - Fiama.</title>
+
+  <!-- Montserrat Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-white text-[#333333] antialiased overflow-x-hidden font-['Montserrat',sans-serif]">
+
+  <!-- Header (Injected via /src/js/main.js) -->
+  <header id="header"></header>
+
+  <!-- Main Content -->
+  <main id="app">
+
+    <!-- 1. BREADCRUMB BANNER -->
+    <section class="w-full bg-[#F5F5F5] py-11 sm:py-16">
+      <div class="max-w-[1300px] mx-auto px-4 sm:px-6 text-center">
+        <h1 class="text-[32px] sm:text-[40px] font-bold text-[#222222] tracking-tight">
+          My Account
+        </h1>
+        <nav aria-label="Breadcrumb"
+          class="mt-2 flex items-center justify-center gap-2 text-[14px] sm:text-[15px] text-[#555555]">
+          <a href="/index.html" class="hover:text-[#E55472] transition-colors">Home</a>
+          <span>&gt;</span>
+          <span class="text-[#222222] font-medium">My Account</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 2. ACCOUNT CONTENT -->
+    <section class="max-w-[1160px] mx-auto px-4 sm:px-6 pt-12 sm:pt-16 pb-16 text-left">
+
+      <!-- ACCOUNT TABS & PANELS (Dashboard default selected; no gray hover) -->
+      <div id="account-dashboard-wrap" class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+        <!-- LEFT SIDEBAR MENU -->
+        <aside class="md:col-span-4 border border-[#E5E5E5] divide-y divide-[#E5E5E5] bg-white text-[16px] sm:text-[17px]">
+          <button type="button" data-acc-tab="dashboard"
+            class="acc-tab-btn w-full px-6 py-[18px] flex items-center justify-between font-medium bg-[#081617] text-white transition-colors cursor-pointer text-left">
+            <span>Dashboard</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 3 2 12h3v8h6v-6h2v6h6v-8h3L12 3z" />
+            </svg>
+          </button>
+
+          <button type="button" data-acc-tab="orders"
+            class="acc-tab-btn w-full px-6 py-[18px] flex items-center justify-between font-normal text-[#777777] hover:text-[#E55472] transition-colors cursor-pointer text-left">
+            <span>Orders</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
+            </svg>
+          </button>
+
+          <button type="button" data-acc-tab="downloads"
+            class="acc-tab-btn w-full px-6 py-[18px] flex items-center justify-between font-normal text-[#777777] hover:text-[#E55472] transition-colors cursor-pointer text-left">
+            <span>Downloads</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 4v16" />
+              <path d="m19 13-7 7-7-7" />
+            </svg>
+          </button>
+
+          <button type="button" data-acc-tab="address"
+            class="acc-tab-btn w-full px-6 py-[18px] flex items-center justify-between font-normal text-[#777777] hover:text-[#E55472] transition-colors cursor-pointer text-left">
+            <span>address</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C8.1 2 5 5.1 5 9c0 5.3 7 13 7 13s7-7.7 7-13c0-3.9-3.1-7-7-7zm0 9.5c-1.4 0-2.5-1.1-2.5-2.5S10.6 6.5 12 6.5s2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5z" />
+            </svg>
+          </button>
+
+          <button type="button" data-acc-tab="details"
+            class="acc-tab-btn w-full px-6 py-[18px] flex items-center justify-between font-normal text-[#777777] hover:text-[#E55472] transition-colors cursor-pointer text-left">
+            <span>Account Details</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z" />
+            </svg>
+          </button>
+
+          <button type="button" id="acc-logout-btn"
+            class="w-full px-6 py-[18px] flex items-center justify-between font-normal text-[#777777] hover:text-[#E55472] transition-colors cursor-pointer text-left">
+            <span>Logout</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+              <polyline points="16 17 21 12 16 7" />
+              <line x1="21" y1="12" x2="9" y2="12" />
+            </svg>
+          </button>
+        </aside>
+
+        <!-- RIGHT TAB PANELS -->
+        <div class="md:col-span-8">
+
+          <!-- 1. Dashboard (Default Open) -->
+          <div data-acc-panel="dashboard" class="acc-panel space-y-5">
+            <div class="bg-[#F5F6F7] px-6 py-[22px] text-[16px] sm:text-[17px] text-[#333333]">
+              <span>Hello </span>
+              <strong class="font-semibold text-[#222222]">UserName</strong>
+              <span> (not </span>
+              <strong class="font-semibold text-[#222222]">UserName</strong>
+              <span>? </span>
+              <button type="button" id="acc-inline-logout"
+                class="text-[#555555] hover:text-[#E55472] underline cursor-pointer">
+                Log out
+              </button>
+              <span>)</span>
+            </div>
+
+            <div class="bg-[#F5F6F7] px-6 py-[22px] text-[16px] sm:text-[17px] text-[#333333] leading-[1.8]">
+              From your account dashboard you can view your recent orders, manage your shipping and billing addresses,
+              and edit your password and account details.
+            </div>
+          </div>
+
+          <!-- 2. Orders -->
+          <div data-acc-panel="orders" class="acc-panel hidden">
+            <div class="w-full overflow-x-auto">
+              <table class="w-full min-w-[540px] text-left border-collapse text-[16px] sm:text-[16.5px]">
+                <thead>
+                  <tr class="border-b border-[#EAEAEA] text-[#111111] font-semibold">
+                    <th class="py-4 pr-4">Order</th>
+                    <th class="py-4 px-4">Date</th>
+                    <th class="py-4 px-4">Status</th>
+                    <th class="py-4 px-4">Total</th>
+                    <th class="py-4 pl-4">Action</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#EAEAEA] text-[#555555]">
+                  <tr>
+                    <td class="py-[18px] pr-4">1</td>
+                    <td class="py-[18px] px-4">Jun 22, 2019</td>
+                    <td class="py-[18px] px-4">Pending</td>
+                    <td class="py-[18px] px-4">$3000</td>
+                    <td class="py-[18px] pl-4">
+                      <a href="/cart.html" class="text-[#333333] hover:text-[#E55472] transition-colors">View</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-[18px] pr-4">2</td>
+                    <td class="py-[18px] px-4">Nov 22, 2019</td>
+                    <td class="py-[18px] px-4">Approved</td>
+                    <td class="py-[18px] px-4">$200</td>
+                    <td class="py-[18px] pl-4">
+                      <a href="/cart.html" class="text-[#333333] hover:text-[#E55472] transition-colors">View</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-[18px] pr-4">3</td>
+                    <td class="py-[18px] px-4">Jan 12, 2027</td>
+                    <td class="py-[18px] px-4">On Hold</td>
+                    <td class="py-[18px] px-4">$990</td>
+                    <td class="py-[18px] pl-4">
+                      <a href="/cart.html" class="text-[#333333] hover:text-[#E55472] transition-colors">View</a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 3. Downloads -->
+          <div data-acc-panel="downloads" class="acc-panel hidden">
+            <div class="w-full overflow-x-auto">
+              <table class="w-full min-w-[580px] text-left border-collapse text-[16px] sm:text-[16.5px]">
+                <thead>
+                  <tr class="border-b border-[#EAEAEA] text-[#111111] font-semibold">
+                    <th class="py-4 pr-4">Product</th>
+                    <th class="py-4 px-4">Date</th>
+                    <th class="py-4 px-4">Expire</th>
+                    <th class="py-4 pl-4">Download</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#EAEAEA] text-[#555555]">
+                  <tr>
+                    <td class="py-[18px] pr-4">Carsafe - Car Service PSD Template</td>
+                    <td class="py-[18px] px-4">Nov 22, 2027</td>
+                    <td class="py-[18px] px-4">Yes</td>
+                    <td class="py-[18px] pl-4">
+                      <a href="/account.html" data-acc-download-file
+                        class="text-[#333333] hover:text-[#E55472] transition-colors">
+                        Download File
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-[18px] pr-4">Carsafe - Car Service HTML Template</td>
+                    <td class="py-[18px] px-4">Nov 10, 2027</td>
+                    <td class="py-[18px] px-4">Yes</td>
+                    <td class="py-[18px] pl-4">
+                      <a href="/account.html" data-acc-download-file
+                        class="text-[#333333] hover:text-[#E55472] transition-colors">
+                        Download File
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-[18px] pr-4">Carsafe - Car Service WordPress Theme</td>
+                    <td class="py-[18px] px-4">Nov 12, 2027</td>
+                    <td class="py-[18px] px-4">Yes</td>
+                    <td class="py-[18px] pl-4">
+                      <a href="/account.html" data-acc-download-file
+                        class="text-[#333333] hover:text-[#E55472] transition-colors">
+                        Download File
+                      </a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 4. address -->
+          <div data-acc-panel="address" class="acc-panel hidden space-y-8">
+            <div class="bg-[#F5F6F7] px-6 py-[18px] text-[16px] sm:text-[16.5px] text-[#333333]">
+              The following addresses will be used on the checkout page by default.
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+              <div class="space-y-3.5">
+                <h3 class="text-[22px] sm:text-[24px] font-semibold text-[#111111]">
+                  Billing Address
+                  <button type="button" data-acc-jump="details"
+                    class="text-[15px] sm:text-[16px] font-normal text-[#333333] hover:text-[#E55472] ml-1 cursor-pointer">
+                    edit
+                  </button>
+                </h3>
+                <p class="text-[16px] font-medium text-[#222222]">Alex Tuntuni</p>
+                <p class="text-[16px] text-[#555555] leading-[1.8]">
+                  1355 Market St, Suite 900<br>
+                  San Francisco, CA 94103
+                </p>
+                <p class="text-[16px] text-[#555555]">Mobile: (123) 456-7890</p>
+              </div>
+
+              <div class="space-y-3.5">
+                <h3 class="text-[22px] sm:text-[24px] font-semibold text-[#111111]">
+                  Shipping Address
+                  <button type="button" data-acc-jump="details"
+                    class="text-[15px] sm:text-[16px] font-normal text-[#333333] hover:text-[#E55472] ml-1 cursor-pointer">
+                    edit
+                  </button>
+                </h3>
+                <p class="text-[16px] font-medium text-[#222222]">Alex Tuntuni</p>
+                <p class="text-[16px] text-[#555555] leading-[1.8]">
+                  1355 Market St, Suite 900<br>
+                  San Francisco, CA 94103
+                </p>
+                <p class="text-[16px] text-[#555555]">Mobile: (123) 456-7890</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Account Details -->
+          <div data-acc-panel="details" class="acc-panel hidden space-y-6">
+            <div class="bg-[#F5F6F7] px-6 py-[18px] text-[16px] sm:text-[16.5px] text-[#333333]">
+              The following addresses will be used on the checkout page by default.
+            </div>
+
+            <form id="acc-details-form" class="space-y-6 text-[15.5px] sm:text-[16px]">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label class="block font-medium text-[#333333] mb-2">First name:</label>
+                  <input type="text"
+                    class="w-full h-[52px] bg-[#F5F6F7] px-4 text-[15.5px] text-[#333333] outline-none focus:ring-1 focus:ring-[#E55472]">
+                </div>
+
+                <div>
+                  <label class="block font-medium text-[#333333] mb-2">Last name:</label>
+                  <input type="text"
+                    class="w-full h-[52px] bg-[#F5F6F7] px-4 text-[15.5px] text-[#333333] outline-none focus:ring-1 focus:ring-[#E55472]">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label class="block font-medium text-[#333333] mb-2">Display Name:</label>
+                  <input type="text" value="Ethan"
+                    class="w-full h-[52px] bg-[#F5F6F7] px-4 text-[15.5px] text-[#333333] outline-none focus:ring-1 focus:ring-[#E55472]">
+                </div>
+
+                <div>
+                  <label class="block font-medium text-[#333333] mb-2">Display Email:</label>
+                  <input type="email" value="example@example.com"
+                    class="w-full h-[52px] bg-[#F5F6F7] px-4 text-[15.5px] text-[#333333] outline-none focus:ring-1 focus:ring-[#E55472]">
+                </div>
+              </div>
+
+              <div class="border border-[#EFEFEF] p-6 sm:p-8 space-y-5">
+                <h3 class="text-[18px] sm:text-[19px] font-medium text-[#222222] uppercase tracking-wide">
+                  PASSWORD CHANGE
+                </h3>
+
+                <div>
+                  <label class="block text-[#333333] mb-2">
+                    Current password (leave blank to leave unchanged):
+                  </label>
+                  <input type="password"
+                    class="w-full h-[52px] bg-[#F5F6F7] px-4 text-[15.5px] text-[#333333] outline-none focus:ring-1 focus:ring-[#E55472]">
+                </div>
+
+                <div>
+                  <label class="block text-[#333333] mb-2">
+                    New password (leave blank to leave unchanged):
+                  </label>
+                  <input type="password"
+                    class="w-full h-[52px] bg-[#F5F6F7] px-4 text-[15.5px] text-[#333333] outline-none focus:ring-1 focus:ring-[#E55472]">
+                </div>
+
+                <div>
+                  <label class="block text-[#333333] mb-2">
+                    Confirm new password:
+                  </label>
+                  <input type="password"
+                    class="w-full h-[52px] bg-[#F5F6F7] px-4 text-[15.5px] text-[#333333] outline-none focus:ring-1 focus:ring-[#E55472]">
+                </div>
+              </div>
+
+              <div>
+                <button type="submit"
+                  class="h-[50px] px-8 bg-[#E55472] hover:bg-[#333333] text-white text-[14.5px] font-semibold uppercase tracking-wider transition-colors cursor-pointer">
+                  SAVE CHANGES
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- SIGN IN TO YOUR ACCOUNT VIEW -->
+      <div id="account-auth-wrap" class="hidden max-w-[980px] mx-auto">
+        <div class="text-center mb-12">
+          <h2 class="text-[36px] sm:text-[46px] font-bold text-[#111111] leading-[1.2]">
+            Sign In<br>To Your Account
+          </h2>
+          <p class="mt-3.5 text-[16px] sm:text-[17px] text-[#666666] leading-[1.8]">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit.<br>
+            Sit aliquid, Non distinctio vel iste.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-start">
+          <div class="md:col-span-6">
+            <form id="acc-signin-form" class="space-y-4">
+              <input type="email" placeholder="Email*"
+                class="w-full h-[54px] bg-[#F5F6F7] px-4 text-[15.5px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+              <input type="password" placeholder="Password*"
+                class="w-full h-[54px] bg-[#F5F6F7] px-4 text-[15.5px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+              <div class="pt-1">
+                <button type="submit"
+                  class="h-[50px] px-8 bg-[#E55472] hover:bg-[#333333] text-white text-[14px] font-semibold uppercase tracking-wider transition-colors cursor-pointer">
+                  SIGN IN
+                </button>
+              </div>
+              <div class="pt-2">
+                <a href="/account.html"
+                  class="text-[13.5px] uppercase tracking-wider text-[#666666] hover:text-[#E55472] transition-colors">
+                  FORGOTTEN YOUR PASSWORD?
+                </a>
+              </div>
+            </form>
+          </div>
+
+          <div class="md:col-span-6 text-center pt-2">
+            <h3 class="text-[18px] sm:text-[20px] font-bold text-[#111111] uppercase tracking-wide">
+              DON&rsquo;T HAVE AN ACCOUNT?
+            </h3>
+            <p class="mt-3.5 text-[15.5px] sm:text-[16px] text-[#666666] leading-[1.8] max-w-[360px] mx-auto">
+              Add items to your wishlistget personalised recommendations check out more quickly track your orders register
+            </p>
+            <div class="mt-6">
+              <a href="/register.html" id="acc-create-account-link"
+                class="inline-flex items-center justify-center h-[50px] px-8 bg-[#E55472] hover:bg-[#333333] text-white text-[14px] font-semibold uppercase tracking-wider transition-colors">
+                CREATE ACCOUNT
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer"></footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+
+</body>
+
+</html>
