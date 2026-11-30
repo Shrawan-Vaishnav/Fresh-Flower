@@ -13,7 +13,7 @@ export function renderHeader() {
           <!-- 1. LEFT: LOGO -->
           <a href="/index.html" class="shrink-0">
             <img
-              src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/logo.png"
+              src="/img/logo.png"
               alt="Fiama Logo"
               class="w-[105px] lg:w-[125px] h-auto"
             >
@@ -100,7 +100,7 @@ export function renderHeader() {
           <!-- STICKY LOGO -->
           <a href="/index.html" id="sticky-logo" class="hidden shrink-0">
             <img
-              src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/logo.png"
+              src="/img/logo.png"
               alt="Fiama Logo"
               class="w-[115px] h-auto"
             >
@@ -315,7 +315,7 @@ export function renderHeader() {
           <div class="mt-8 flex items-center justify-between px-6 pb-4 border-b border-gray-100">
             <a href="/index.html" class="shrink-0">
               <img
-                src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/logo.png"
+                src="/img/logo.png"
                 alt="Fiama Logo"
                 class="w-[105px] h-auto"
               >

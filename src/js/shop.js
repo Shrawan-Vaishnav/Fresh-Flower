@@ -13,7 +13,7 @@ export function initShopPage() {
       oldPrice: null,
       badge: "HOT",
       badgeType: "hot",
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/2.png",
+      img: "/img/product/2.png",
       desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Recusandae asperiores sit odit nesciunt, aliquid, deleniti non et ut dolorem!",
     },
     {
@@ -23,7 +23,7 @@ export function initShopPage() {
       oldPrice: 21,
       badge: "10%",
       badgeType: "discount",
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/1.png",
+      img: "/img/product/1.png",
       desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Recusandae asperiores sit odit nesciunt, aliquid, deleniti non et ut dolorem!",
     },
     {
@@ -33,7 +33,7 @@ export function initShopPage() {
       oldPrice: null,
       badge: "HOT",
       badgeType: "hot",
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/4.png",
+      img: "/img/product/4.png",
       desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Recusandae asperiores sit odit nesciunt, aliquid, deleniti non et ut dolorem!",
     },
     {
@@ -43,7 +43,7 @@ export function initShopPage() {
       oldPrice: 26,
       badge: "10%",
       badgeType: "discount",
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/7.png",
+      img: "/img/product/7.png",
       desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Recusandae asperiores sit odit nesciunt, aliquid, deleniti non et ut dolorem!",
     },
     {
@@ -53,7 +53,7 @@ export function initShopPage() {
       oldPrice: null,
       badge: "HOT",
       badgeType: "hot",
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/3.png",
+      img: "/img/product/3.png",
       desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Recusandae asperiores sit odit nesciunt, aliquid, deleniti non et ut dolorem!",
     },
     {
@@ -63,7 +63,7 @@ export function initShopPage() {
       oldPrice: 21,
       badge: "10%",
       badgeType: "discount",
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/8.png",
+      img: "/img/product/8.png",
       desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Recusandae asperiores sit odit nesciunt, aliquid, deleniti non et ut dolorem!",
     },
     {
@@ -73,7 +73,7 @@ export function initShopPage() {
       oldPrice: null,
       badge: "HOT",
       badgeType: "hot",
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/4.png",
+      img: "/img/product/4.png",
       desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Recusandae asperiores sit odit nesciunt, aliquid, deleniti non et ut dolorem!",
     },
     {
@@ -83,7 +83,7 @@ export function initShopPage() {
       oldPrice: 21,
       badge: "10%",
       badgeType: "discount",
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/1.png",
+      img: "/img/product/1.png",
       desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Recusandae asperiores sit odit nesciunt, aliquid, deleniti non et ut dolorem!",
     },
     {
@@ -93,7 +93,7 @@ export function initShopPage() {
       oldPrice: null,
       badge: "HOT",
       badgeType: "hot",
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/5.png",
+      img: "/img/product/5.png",
       desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Recusandae asperiores sit odit nesciunt, aliquid, deleniti non et ut dolorem!",
     },
   ];

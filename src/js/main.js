@@ -10,6 +10,7 @@ import { initCheckoutPage } from './checkout.js';
 import { initAccountPage } from './account.js';
 import { initRegisterPage } from './register.js';
 import { initLoginPage } from './login.js';
+import { initContactPage } from './contact.js';
 
 // Display Header & Footer
 renderHeader();
@@ -24,6 +25,7 @@ initCheckoutPage();
 initAccountPage();
 initRegisterPage();
 initLoginPage();
+initContactPage();
 
 // <---------------------------Static Right Slide-Out Cart Drawer------------------------->
 (function initHeaderCartDrawer() {
@@ -42,25 +44,25 @@ initLoginPage();
       title: "Premium Joyful",
       price: 65,
       qty: 1,
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/2.png",
+      img: "/img/product/2.png",
     },
     {
       title: "The White Rose",
       price: 85,
       qty: 1,
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/3.png",
+      img: "/img/product/3.png",
     },
     {
       title: "Red Rose Bouquet",
       price: 92,
       qty: 1,
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/4.png",
+      img: "/img/product/4.png",
     },
     {
       title: "Pink Flower Tree",
       price: 68,
       qty: 1,
-      img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/1.png",
+      img: "/img/product/1.png",
     },
   ];
 
