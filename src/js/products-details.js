@@ -3,7 +3,7 @@ export function initProductDetailsPage() {
   if (!mainImg) return;
 
   const DEFAULT_MAIN_IMG =
-    "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/2.png";
+    "/img/product/2.png";
   mainImg.src = DEFAULT_MAIN_IMG;
   mainImg.alt = "Pink Flower Tree Red";
 

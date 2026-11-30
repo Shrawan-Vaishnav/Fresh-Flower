@@ -14,37 +14,37 @@ export function renderFooter() {
 
               <!-- 1. Florist -->
               <div class="brand-slide shrink-0 w-1/2 sm:w-1/3 lg:w-1/6 flex items-center justify-center py-4 px-3">
-                <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/brand-logo/1.png" alt="Florist Center Garden" draggable="false"
+                <img src="/img/brand-logo/1.png" alt="Florist Center Garden" draggable="false"
                   class="max-h-[80px] w-auto opacity-75 hover:opacity-100 transition duration-300 object-contain pointer-events-none select-none">
               </div>
 
               <!-- 2. Nature -->
               <div class="brand-slide shrink-0 w-1/2 sm:w-1/3 lg:w-1/6 flex items-center justify-center py-4 px-3">
-                <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/brand-logo/2.png" alt="Nature Vintage Logo" draggable="false"
+                <img src="/img/brand-logo/2.png" alt="Nature Vintage Logo" draggable="false"
                   class="max-h-[80px] w-auto opacity-75 hover:opacity-100 transition duration-300 object-contain pointer-events-none select-none">
               </div>
 
               <!-- 3. Anna & John -->
               <div class="brand-slide shrink-0 w-1/2 sm:w-1/3 lg:w-1/6 flex items-center justify-center py-4 px-3">
-                <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/brand-logo/3.png" alt="Anna & John" draggable="false"
+                <img src="/img/brand-logo/3.png" alt="Anna & John" draggable="false"
                   class="max-h-[80px] w-auto opacity-75 hover:opacity-100 transition duration-300 object-contain pointer-events-none select-none">
               </div>
 
               <!-- 4. Anna & John (Leaf) -->
               <div class="brand-slide shrink-0 w-1/2 sm:w-1/3 lg:w-1/6 flex items-center justify-center py-4 px-3">
-                <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/brand-logo/4.png" alt="Anna & John" draggable="false"
+                <img src="/img/brand-logo/4.png" alt="Anna & John" draggable="false"
                   class="max-h-[80px] w-auto opacity-75 hover:opacity-100 transition duration-300 object-contain pointer-events-none select-none">
               </div>
 
               <!-- 5. Claire & Smith -->
               <div class="brand-slide shrink-0 w-1/2 sm:w-1/3 lg:w-1/6 flex items-center justify-center py-4 px-3">
-                <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/brand-logo/5.png" alt="Claire & Smith" draggable="false"
+                <img src="/img/brand-logo/5.png" alt="Claire & Smith" draggable="false"
                   class="max-h-[80px] w-auto opacity-75 hover:opacity-100 transition duration-300 object-contain pointer-events-none select-none">
               </div>
 
               <!-- 6. Florist -->
               <div class="brand-slide shrink-0 w-1/2 sm:w-1/3 lg:w-1/6 flex items-center justify-center py-4 px-3">
-                <img src="https://tunatheme.com/tf/html/fiama-preview/fiama/img/brand-logo/1.png" alt="Florist Center Garden" draggable="false"
+                <img src="/img/brand-logo/1.png" alt="Florist Center Garden" draggable="false"
                   class="max-h-[80px] w-auto opacity-75 hover:opacity-100 transition duration-300 object-contain pointer-events-none select-none">
               </div>
 

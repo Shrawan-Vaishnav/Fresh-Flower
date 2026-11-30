@@ -5,7 +5,7 @@ const FIXED_CART_ITEMS = [
     unitPriceText: "$149.00",
     lineTotalText: "$298.00",
     qty: 2,
-    img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/1.png",
+    img: "/img/product/1.png",
   },
   {
     id: "OE-Replica-Wheels",
@@ -13,7 +13,7 @@ const FIXED_CART_ITEMS = [
     unitPriceText: "$85.00",
     lineTotalText: "$170.00",
     qty: 2,
-    img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/2.png",
+    img: "/img/product/2.png",
   },
   {
     id: "Wheel-Bearing-Retainer",
@@ -21,7 +21,7 @@ const FIXED_CART_ITEMS = [
     unitPriceText: "$75.00",
     lineTotalText: "$150.00",
     qty: 2,
-    img: "https://tunatheme.com/tf/html/fiama-preview/fiama/img/product/3.png",
+    img: "/img/product/3.png",
   },
 ];
 

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Fiama.</title>
+
+  <!-- Montserrat Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-white text-[#333333] antialiased overflow-x-hidden font-['Montserrat',sans-serif]">
+
+  <!-- Header (Injected via /src/js/main.js) -->
+  <header id="header"></header>
+
+  <!-- Main Content -->
+  <main id="app">
+
+    <!-- 1. BREADCRUMB BANNER -->
+    <section class="w-full bg-[#EFEFEF] py-10 sm:py-14">
+      <div class="max-w-[1300px] mx-auto px-4 sm:px-6 text-center">
+        <h1 class="text-[28px] sm:text-[34px] font-bold text-[#111111] tracking-tight">
+          Contact Us
+        </h1>
+        <nav aria-label="Breadcrumb"
+          class="mt-1.5 flex items-center justify-center gap-2 text-[12.5px] sm:text-[13px] text-[#333333]">
+          <a href="/index.html" class="hover:text-[#E55472] transition-colors">Home</a>
+          <span>&gt;</span>
+          <span class="font-medium text-[#111111]">Contact</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 2. CONTACT SECTION -->
+    <section class="max-w-[1100px] mx-auto px-4 sm:px-6 pt-14 sm:pt-20 pb-20 text-left">
+
+      <div class="text-center mb-12 sm:mb-14">
+        <h2 class="text-[36px] sm:text-[44px] font-bold text-[#111111] leading-[1.18]">
+          Get In Touch
+        </h2>
+        <p class="mt-4 text-[14.5px] sm:text-[15.5px] text-[#666666] leading-[1.8]">
+          Questions about an order, a custom bouquet or delivery?<br class="hidden sm:inline">
+          Send us a message and we&rsquo;ll get back to you soon.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-start">
+
+        <!-- Left Column: Contact Details -->
+        <div class="md:col-span-4 space-y-6">
+          <div class="bg-[#F5F6F7] p-6">
+            <h3 class="text-[15px] font-bold text-[#111111] uppercase tracking-wide">Address</h3>
+            <p class="mt-2 text-[14.5px] text-[#666666] leading-[1.8]">Brooklyn, New York, United States</p>
+          </div>
+          <div class="bg-[#F5F6F7] p-6">
+            <h3 class="text-[15px] font-bold text-[#111111] uppercase tracking-wide">Phone</h3>
+            <a href="tel:+0123456789"
+              class="mt-2 inline-block text-[14.5px] text-[#666666] hover:text-[#E55472] transition-colors">+0123-456789</a>
+          </div>
+          <div class="bg-[#F5F6F7] p-6">
+            <h3 class="text-[15px] font-bold text-[#111111] uppercase tracking-wide">Email</h3>
+            <a href="mailto:example@example.com"
+              class="mt-2 inline-block text-[14.5px] text-[#666666] hover:text-[#E55472] transition-colors">example@example.com</a>
+          </div>
+        </div>
+
+        <!-- Right Column: Contact Form -->
+        <div class="md:col-span-8">
+          <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field"
+            class="space-y-4">
+            <input type="hidden" name="form-name" value="contact">
+            <p class="hidden">
+              <label>Don&rsquo;t fill this out: <input name="bot-field"></label>
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="block">
+                <span class="sr-only">Name</span>
+                <input name="name" type="text" required placeholder="Name*"
+                  class="w-full h-[54px] bg-[#F5F6F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+              </label>
+              <label class="block">
+                <span class="sr-only">Email</span>
+                <input name="email" type="email" required placeholder="Email*"
+                  class="w-full h-[54px] bg-[#F5F6F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+              </label>
+            </div>
+
+            <label class="block">
+              <span class="sr-only">Subject</span>
+              <input name="subject" type="text" placeholder="Subject"
+                class="w-full h-[54px] bg-[#F5F6F7] px-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472]">
+            </label>
+
+            <label class="block">
+              <span class="sr-only">Message</span>
+              <textarea name="message" rows="6" required placeholder="Message*"
+                class="w-full bg-[#F5F6F7] px-4 py-4 text-[14.5px] sm:text-[15px] text-[#333333] placeholder:text-[#888888] outline-none focus:ring-1 focus:ring-[#E55472] resize-y"></textarea>
+            </label>
+
+            <div class="pt-2 flex flex-wrap items-center gap-4">
+              <button id="contact-submit-btn" type="submit"
+                class="h-[48px] px-8 bg-[#E55472] hover:bg-[#333333] disabled:opacity-60 text-white text-[13px] font-semibold uppercase tracking-wider transition-colors cursor-pointer">
+                SEND MESSAGE
+              </button>
+              <p id="contact-form-status" role="status" aria-live="polite" class="text-[14px]"></p>
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer"></footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+
+</body>
+
+</html>
